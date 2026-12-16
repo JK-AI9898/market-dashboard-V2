@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Market Brief — 10 Core Instruments</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .card-hover { transition: transform 0.15s ease, border-color 0.15s ease; }
+    .card-hover:hover { transform: translateY(-1px); }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.35); border-radius: 999px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen antialiased">
+
+  <header class="sticky top-0 z-30 border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-950/90 backdrop-blur">
+    <div class="max-w-[1440px] mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-600 flex items-center justify-center text-white font-bold text-sm shadow">MB</div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight">Morning Market Brief</h1>
+            <span id="healthBadge" onclick="toggleAuditDrawer()" class="cursor-pointer text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Checking...</span>
+            <span id="vixHeaderBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full border">VIX --</span>
+          </div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 mt-0.5">
+            <span id="mytClock" class="font-mono">--:--:-- MYT</span>
+            <span>•</span>
+            <span id="nextSyncCountdown" class="font-mono text-cyan-600 dark:text-cyan-400">Next 7AM MYT: --</span>
+            <span>•</span>
+            <span id="lastSyncedLabel">Synced: --</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="reloadJson('all')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm">↻ Refresh All</button>
+        <button onclick="reloadJson('data')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700">↻ Data</button>
+        <button onclick="reloadJson('news')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700">↻ News</button>
+        <button id="btnToggleNews" onclick="toggleNewsPanel()" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900">Hide News</button>
+        <button onclick="openCloudModal()" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-600/15 hover:bg-cyan-600/25 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">⚡ Cloud Sync</button>
+        <button onclick="toggleTheme()" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800" title="Toggle Dark/Light">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="statusBanner" class="hidden max-w-[1440px] mx-auto px-4 pt-3"></div>
+
+  <main class="max-w-[1440px] mx-auto px-4 py-5 space-y-6">
+    <div id="mainSplit" class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+      <!-- 10 CORE INSTRUMENTS (2x5 GRID) -->
+      <div id="marketCol" class="xl:col-span-8">
+        <div id="marketGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      </div>
+
+      <!-- OPTIONAL TOP 10 WORLD & MACRO NEWS -->
+      <div id="newsCol" class="xl:col-span-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+        <div class="flex items-center justify-between pb-2.5 mb-3 border-b border-slate-200 dark:border-slate-800">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">Top 10 Macro News</h2>
+          <span id="newsCount" class="text-[11px] font-mono text-slate-500">0 stories</span>
+        </div>
+        <input id="searchInput" oninput="renderNews()" type="text" placeholder="Filter headlines..." class="w-full mb-3 px-2.5 py-1.5 rounded-md bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-xs focus:outline-none focus:border-cyan-500" />
+        <div id="newsList" class="space-y-2.5 max-h-[720px] overflow-y-auto custom-scroll pr-1"></div>
+      </div>
+    </div>
+
+    <!-- COLLAPSIBLE MATH & DATA AUDIT DRAWER -->
+    <section id="auditDrawer" class="hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">10-Instrument Math &amp; Feed Audit</h3>
+        <button onclick="toggleAuditDrawer()" class="text-xs text-slate-400 hover:text-slate-200">✕ Close</button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs font-mono">
+          <thead>
+            <tr class="border-b border-slate-200 dark:border-slate-800 text-slate-500">
+              <th class="py-1.5 pr-3">Symbol</th>
+              <th class="py-1.5 pr-3">Price</th>
+              <th class="py-1.5 pr-3">Prev Close</th>
+              <th class="py-1.5 pr-3">Abs / %</th>
+              <th class="py-1.5 pr-3">Math</th>
+              <th class="py-1.5 pr-3">Source</th>
+              <th class="py-1.5">Status</th>
+            </tr>
+          </thead>
+          <tbody id="auditTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/70"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- CLOUD SYNC MODAL -->
+  <div id="cloudModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl max-w-lg w-full p-5 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-sm font-bold">⚡ On-Demand GitHub Actions Sync</h3>
+        <button onclick="closeCloudModal()" class="text-slate-400 hover:text-slate-200 text-sm">✕</button>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+        Auto-runs daily at <strong>6:50 AM MYT</strong> via GitHub Actions. Save your repo below to trigger an instant refresh anytime.
+      </p>
+      <div class="space-y-2.5 text-xs">
+        <div>
+          <label class="block font-semibold mb-1">GitHub Repo (owner/repo)</label>
+          <input id="ghRepoInput" type="text" placeholder="JK-AI9898/market-dashboard-" class="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 font-mono" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Optional Fine-Grained Token (Actions: Read &amp; Write)</label>
+          <input id="ghTokenInput" type="password" placeholder="github_pat_... (leave blank to open Actions tab)" class="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 font-mono" />
+        </div>
+      </div>
+      <div id="cloudSyncMsg" class="hidden text-xs p-2.5 rounded-lg"></div>
+      <div class="flex justify-end gap-2 pt-1">
+        <button onclick="saveCloudConfig()" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700">Save</button>
+        <button onclick="triggerCloudWorkflow('all')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">⚡ Trigger Sync Now</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+const TICKER_ORDER = ['sp500','nasdaq','dow','xauusd','dxy','vix','cocoa','fcpo','wti','us10y'];
+let appData = null;
+let showNews = true;
+
+function getVixRegime(v) {
+  if (v === null || v === undefined || isNaN(v)) return { idx: 2, label: 'Unknown', bg: 'bg-slate-500/15 text-slate-400 border-slate-500/30', fill: '#f1f5f9', stroke: '#94a3b8' };
+  if (v >= 30) return { idx: 0, label: 'Extreme Fear',  bg: 'bg-rose-500/15 text-rose-500 border-rose-500/40',       fill: '#fecdd3', stroke: '#be123c' };
+  if (v >= 20) return { idx: 1, label: 'Fear',          bg: 'bg-orange-500/15 text-orange-500 border-orange-500/40', fill: '#fed7aa', stroke: '#ea580c' };
+  if (v >= 15) return { idx: 2, label: 'Neutral',       bg: 'bg-amber-500/15 text-amber-500 border-amber-500/40',   fill: '#fef08a', stroke: '#ca8a04' };
+  if (v >= 12) return { idx: 3, label: 'Greed',         bg: 'bg-emerald-500/15 text-emerald-500 border-emerald-500/40', fill: '#bbf7d0', stroke: '#16a34a' };
+  return              { idx: 4, label: 'Extreme Greed', bg: 'bg-teal-500/15 text-teal-400 border-teal-500/40',       fill: '#99f6e4', stroke: '#059669' };
+}
+
+function vixToAngle(v) {
+  const pts = [[40,180],[30,144],[20,108],[15,72],[12,36],[10,0]];
+  if (v >= 40) return 180;
+  if (v <= 10) return 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [v1, a1] = pts[i], [v2, a2] = pts[i+1];
+    if (v <= v1 && v >= v2) return a1 + ((v1 - v) / (v1 - v2)) * (a2 - a1);
+  }
+  return 90;
+}
+
+function polar(cx, cy, r, deg) {
+  const rad = (deg * Math.PI) / 180;
+  return [cx + r * Math.cos(rad), cy - r * Math.sin(rad)];
+}
+
+function annularWedgePath(cx, cy, rOut, rIn, startDeg, endDeg) {
+  const [x1, y1] = polar(cx, cy, rOut, startDeg);
+  const [x2, y2] = polar(cx, cy, rOut, endDeg);
+  const [x3, y3] = polar(cx, cy, rIn, endDeg);
+  const [x4, y4] = polar(cx, cy, rIn, startDeg);
+  return `M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${rOut} ${rOut} 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)} L ${x3.toFixed(2)} ${y3.toFixed(2)} A ${rIn} ${rIn} 0 0 0 ${x4.toFixed(2)} ${y4.toFixed(2)} Z`;
+}
+
+function buildVixDialSvg(vixVal) {
+  const cx = 130, cy = 116, rOut = 104, rIn = 62;
+  const reg = getVixRegime(vixVal);
+  const wedges = [
+    { start: 180, end: 145.5, label1: 'EXTREME', label2: 'FEAR',  mid: 162.75 },
+    { start: 143.5, end: 109.5, label1: 'FEAR',  label2: '',      mid: 126.5 },
+    { start: 107.5, end: 72.5, label1: 'NEUTRAL', label2: '',      mid: 90 },
+    { start: 70.5, end: 36.5, label1: 'GREED',   label2: '',      mid: 53.5 },
+    { start: 34.5, end: 0, label1: 'EXTREME',    label2: 'GREED', mid: 17.25 }
+  ];
+  let paths = '';
+  wedges.forEach((w, idx) => {
+    const active = idx === reg.idx;
+    paths += `<path d="${annularWedgePath(cx, cy, rOut, rIn, w.start, w.end)}" fill="${active ? reg.fill : 'rgba(148,163,184,0.13)'}" stroke="${active ? reg.stroke : 'rgba(148,163,184,0.28)'}" stroke-width="${active ? '1.8' : '0.8'}" />`;
+    const [lx, ly] = polar(cx, cy, 83, w.mid);
+    const rot = 90 - w.mid;
+    const tf = active ? '#0f172a' : '#94a3b8';
+    if (w.label2) {
+      paths += `<text x="${lx.toFixed(1)}" y="${(ly-3).toFixed(1)}" text-anchor="middle" font-size="6.4" font-weight="800" fill="${tf}" transform="rotate(${rot.toFixed(1)} ${lx.toFixed(1)} ${ly.toFixed(1)})">${w.label1}</text>`;
+      paths += `<text x="${lx.toFixed(1)}" y="${(ly+5).toFixed(1)}" text-anchor="middle" font-size="6.4" font-weight="800" fill="${tf}" transform="rotate(${rot.toFixed(1)} ${lx.toFixed(1)} ${ly.toFixed(1)})">${w.label2}</text>`;
+    } else {
+      paths += `<text x="${lx.toFixed(1)}" y="${(ly+2).toFixed(1)}" text-anchor="middle" font-size="6.8" font-weight="800" fill="${tf}" transform="rotate(${rot.toFixed(1)} ${lx.toFixed(1)} ${ly.toFixed(1)})">${w.label1}</text>`;
+    }
+  });
+  [[40,178],[30,144],[20,108],[15,72],[12,36],[10,2]].forEach(([txt, deg]) => {
+    const [tx, ty] = polar(cx, cy, 52, deg);
+    paths += `<text x="${tx.toFixed(1)}" y="${(ty+2.5).toFixed(1)}" text-anchor="middle" font-size="7" font-weight="600" fill="#64748b">${txt}</text>`;
+  });
+  const ang = vixToAngle(isNaN(vixVal) ? 17.5 : vixVal);
+  const [tipX, tipY] = polar(cx, cy, 84, ang);
+  const [b1X, b1Y] = polar(cx, cy, 5, ang + 90);
+  const [b2X, b2Y] = polar(cx, cy, 5, ang - 90);
+  const needle = `<polygon points="${tipX.toFixed(1)},${tipY.toFixed(1)} ${b1X.toFixed(1)},${b1Y.toFixed(1)} ${b2X.toFixed(1)},${b2Y.toFixed(1)}" fill="#0f172a" class="dark:fill-slate-100" />`;
+  const hub = `<circle cx="${cx}" cy="${cy}" r="18" class="fill-white dark:fill-slate-900 stroke-slate-300 dark:stroke-slate-700" stroke-width="1.5" />
+               <text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="11.5" font-weight="800" class="fill-slate-900 dark:fill-white">${isNaN(vixVal) ? '--' : vixVal.toFixed(2)}</text>`;
+  return `<svg viewBox="0 0 260 132" class="w-full h-[108px] overflow-visible">${paths}${needle}${hub}</svg>`;
+}
+
+function buildSparkline(pts, isUp) {
+  if (!pts || pts.length < 2) return '';
+  const min = Math.min(...pts), max = Math.max(...pts), span = max - min || 1;
+  const w = 72, h = 24;
+  const coords = pts.map((v, i) => `${((i/(pts.length-1))*w).toFixed(1)},${(h-((v-min)/span)*(h-4)-2).toFixed(1)}`).join(' ');
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" class="shrink-0"><polyline fill="none" stroke="${isUp ? '#10b981' : '#f43f5e'}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/></svg>`;
+}
+
+function fmtNum(v, dec) {
+  if (v === null || v === undefined || isNaN(v)) return '--';
+  return Number(v).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+}
+
+function statusPill(status) {
+  if (status === 'LIVE') return `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">LIVE</span>`;
+  if (status === 'FETCH_ERR') return `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-500">FETCH ERR</span>`;
+  return `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-400">SEED</span>`;
+}
+
+function renderCard(m) {
+  if (!m) return '';
+  const isVix = m.id === 'vix';
+  const dec = m.decimals ?? 2;
+  const hasVal = m.price !== null && m.price !== undefined && !isNaN(m.price);
+  const abs = m.absChange ?? 0;
+  const pct = m.pctChange ?? 0;
+  const chgColor = isVix ? (abs > 0 ? 'text-rose-500' : 'text-emerald-500') : (abs >= 0 ? 'text-emerald-500' : 'text-rose-500');
+  const sign = abs >= 0 ? '+' : '';
+
+  if (isVix) {
+    const reg = getVixRegime(hasVal ? m.price : NaN);
+    return `
+      <a href="${m.link}" target="_blank" rel="noopener" class="card-hover block rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3.5 shadow-sm hover:border-cyan-500/60">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <div>
+            <div class="flex items-center gap-1.5"><span class="font-mono text-xs font-bold text-cyan-600 dark:text-cyan-400">${m.symbol}</span>${statusPill(m.status)}</div>
+            <div class="text-xs font-semibold text-slate-600 dark:text-slate-300">${m.name}</div>
+          </div>
+          <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${reg.bg}">Status: ${reg.label}</span>
+        </div>
+        ${buildVixDialSvg(hasVal ? m.price : NaN)}
+        <div class="flex items-center justify-between text-[11px] font-mono pt-1 border-t border-slate-100 dark:border-slate-800">
+          <span class="font-semibold ${chgColor}">${hasVal ? `${sign}${fmtNum(abs, dec)} (${sign}${pct.toFixed(2)}%)` : 'FETCH ERR'}</span>
+          <span class="text-slate-400">Prev ${fmtNum(m.prevClose, dec)}</span>
+        </div>
+      </a>`;
+  }
+
+  return `
+    <a href="${m.link}" target="_blank" rel="noopener" class="card-hover flex flex-col justify-between rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3.5 shadow-sm hover:border-cyan-500/60">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5"><span class="font-mono text-xs font-bold text-cyan-600 dark:text-cyan-400">${m.symbol}</span>${statusPill(m.status)}</div>
+          <div class="text-xs font-semibold text-slate-600 dark:text-slate-300 truncate mt-0.5">${m.name}</div>
+        </div>
+        ${buildSparkline(m.spark, abs >= 0)}
+      </div>
+      <div class="my-2.5 flex items-baseline justify-between gap-2">
+        <div class="font-mono text-xl font-extrabold tracking-tight">${fmtNum(m.price, dec)}</div>
+        <span class="text-[10px] font-mono uppercase text-slate-400">${m.unit || ''}</span>
+      </div>
+      <div class="flex items-center justify-between text-[11px] font-mono pt-1.5 border-t border-slate-100 dark:border-slate-800">
+        <span class="font-semibold ${chgColor}">${hasVal ? `${sign}${fmtNum(abs, dec)} (${sign}${pct.toFixed(2)}%)` : 'FETCH ERR'}</span>
+        <span class="text-slate-400">Prev ${fmtNum(m.prevClose, dec)}</span>
+      </div>
+    </a>`;
+}
+
+function renderMarkets() {
+  if (!appData?.markets) return;
+  const m = appData.markets;
+  document.getElementById('marketGrid').innerHTML = TICKER_ORDER.map(id => renderCard(m[id])).join('');
+
+  const vix = m.vix;
+  const reg = getVixRegime(vix?.price ?? NaN);
+  const vb = document.getElementById('vixHeaderBadge');
+  vb.className = `text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${reg.bg}`;
+  vb.textContent = `VIX ${vix?.price !== null && vix?.price !== undefined ? vix.price.toFixed(2) : '--'} • ${reg.label}`;
+
+  let liveOk = 0, mathOk = 0;
+  document.getElementById('auditTableBody').innerHTML = TICKER_ORDER.map(id => {
+    const it = m[id];
+    if (!it) return '';
+    const dec = it.decimals ?? 2;
+    const hasNum = it.price !== null && it.prevClose !== null && !isNaN(it.price) && !isNaN(it.prevClose);
+    const exp = hasNum ? Number((it.price - it.prevClose).toFixed(dec)) : null;
+    const pass = hasNum && Math.abs(exp - (it.absChange ?? 0)) < 0.001;
+    if (it.status === 'LIVE') liveOk++;
+    if (pass) mathOk++;
+    return `<tr>
+      <td class="py-1.5 pr-3 font-bold">${it.symbol}</td>
+      <td class="py-1.5 pr-3">${fmtNum(it.price, dec)}</td>
+      <td class="py-1.5 pr-3">${fmtNum(it.prevClose, dec)}</td>
+      <td class="py-1.5 pr-3">${hasNum ? `${it.absChange >= 0 ? '+' : ''}${fmtNum(it.absChange, dec)} (${it.pctChange}%)` : '--'}</td>
+      <td class="py-1.5 pr-3 ${pass ? 'text-emerald-500' : 'text-rose-500'}">${pass ? '✓ PASS' : '✗ FAIL'}</td>
+      <td class="py-1.5 pr-3 text-slate-400">${it.source || '--'}</td>
+      <td class="py-1.5">${statusPill(it.status)}</td>
+    </tr>`;
+  }).join('');
+  document.getElementById('healthBadge').textContent = `✓ ${liveOk}/10 Live • ${mathOk}/10 Math OK`;
+}
+
+function relativeAge(iso) {
+  if (!iso) return 'Recent';
+  const ms = Date.now() - new Date(iso).getTime();
+  if (isNaN(ms) || ms < 0) return 'Just now';
+  const mins = Math.floor(ms / 60000);
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 48) return `${hrs}h ago`;
+  return `${Math.floor(hrs / 24)}d ago`;
+}
+
+function renderNews() {
+  const items = Array.isArray(appData?.news) ? appData.news : (appData?.news?.world || []);
+  const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+  const filtered = items.filter(it => !q || `${it.title} ${it.source}`.toLowerCase().includes(q));
+  document.getElementById('newsCount').textContent = `${filtered.length} stories`;
+  const el = document.getElementById('newsList');
+  if (!filtered.length) {
+    el.innerHTML = `<div class="text-xs text-slate-400 py-6 text-center">No headlines found.</div>`;
+    return;
+  }
+  el.innerHTML = filtered.map(it => `
+    <a href="${it.link}" target="_blank" rel="noopener" class="block p-2.5 rounded-lg border border-slate-100 dark:border-slate-800/80 hover:border-cyan-500/50 transition">
+      <div class="flex items-center gap-1.5 text-[10px] mb-1">
+        <span class="font-mono font-bold text-slate-400">#${it.rank}</span>
+        <span class="font-bold px-1.5 py-0.5 rounded ${it.impact === 'HIGH' ? 'bg-rose-500/15 text-rose-500' : 'bg-amber-500/15 text-amber-500'}">${it.impact || 'MACRO'}</span>
+        <span class="font-mono text-cyan-500">${relativeAge(it.publishedAt)}</span>
+        <span class="text-slate-400 truncate">• ${it.source}</span>
+      </div>
+      <div class="text-xs font-semibold leading-snug">${it.title}</div>
+    </a>`).join('');
+}
+
+function toggleNewsPanel() {
+  showNews = !showNews;
+  document.getElementById('newsCol').classList.toggle('hidden', !showNews);
+  const mc = document.getElementById('marketCol');
+  const mg = document.getElementById('marketGrid');
+  if (showNews) {
+    mc.className = 'xl:col-span-8';
+    mg.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
+    document.getElementById('btnToggleNews').textContent = 'Hide News';
+  } else {
+    mc.className = 'xl:col-span-12';
+    mg.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3';
+    document.getElementById('btnToggleNews').textContent = 'Show News';
+  }
+}
+
+function showBanner(html, tone = 'ok') {
+  const styles = {
+    ok: 'bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-300',
+    warn: 'bg-amber-500/10 border-amber-500/30 text-amber-600 dark:text-amber-300',
+    err: 'bg-rose-500/10 border-rose-500/30 text-rose-600 dark:text-rose-300'
+  };
+  const b = document.getElementById('statusBanner');
+  b.innerHTML = `<div class="rounded-xl border px-3.5 py-2 text-xs flex items-center justify-between ${styles[tone]}"><div>${html}</div><button onclick="document.getElementById('statusBanner').classList.add('hidden')">✕</button></div>`;
+  b.classList.remove('hidden');
+}
+
+async function reloadJson(lane = 'all') {
+  try {
+    const resp = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    const fresh = await resp.json();
+    if (!appData || lane === 'all' || lane === 'init') appData = fresh;
+    else {
+      appData.meta = fresh.meta || appData.meta;
+      if (lane === 'data') appData.markets = fresh.markets;
+      if (lane === 'news') appData.news = fresh.news;
+    }
+    document.getElementById('lastSyncedLabel').textContent = 'Synced: ' + (appData.meta?.syncedAtMYT || '--');
+    renderMarkets();
+    renderNews();
+    if (lane !== 'init') showBanner(`Reloaded latest <strong>data.json</strong> (${lane}) • ${appData.meta?.syncedAtMYT || ''}`, 'ok');
+  } catch (err) {
+    showBanner('Could not load <code>./data.json</code>: ' + err.message, 'err');
+  }
+}
+
+function openCloudModal() {
+  document.getElementById('ghRepoInput').value = localStorage.getItem('mb_gh_repo') || 'JK-AI9898/market-dashboard-';
+  document.getElementById('ghTokenInput').value = localStorage.getItem('mb_gh_token') || '';
+  document.getElementById('cloudModal').classList.remove('hidden');
+}
+function closeCloudModal() { document.getElementById('cloudModal').classList.add('hidden'); }
+function saveCloudConfig() {
+  localStorage.setItem('mb_gh_repo', document.getElementById('ghRepoInput').value.trim());
+  localStorage.setItem('mb_gh_token', document.getElementById('ghTokenInput').value.trim());
+}
+async function triggerCloudWorkflow(lane = 'all') {
+  saveCloudConfig();
+  const repo = (localStorage.getItem('mb_gh_repo') || '').trim();
+  const token = (localStorage.getItem('mb_gh_token') || '').trim();
+  const msg = document.getElementById('cloudSyncMsg');
+  if (!token) { window.open(`https://github.com/${repo}/actions/workflows/morning_sync.yml`, '_blank'); return; }
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/morning_sync.yml/dispatches`, {
+      method: 'POST',
+      headers: { 'Accept': 'application/vnd.github+json', 'Authorization': `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ref: 'main', inputs: { lane } })
+    });
+    msg.className = res.status === 204 ? 'text-xs p-2.5 rounded-lg bg-emerald-500/15 text-emerald-500' : 'text-xs p-2.5 rounded-lg bg-rose-500/15 text-rose-500';
+    msg.textContent = res.status === 204 ? '✓ Triggered! Wait ~45s and click Refresh All.' : `HTTP ${res.status}`;
+    msg.classList.remove('hidden');
+  } catch (e) {
+    msg.className = 'text-xs p-2.5 rounded-lg bg-rose-500/15 text-rose-500';
+    msg.textContent = e.message;
+    msg.classList.remove('hidden');
+  }
+}
+
+function tickClock() {
+  const now = new Date();
+  document.getElementById('mytClock').textContent = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kuala_Lumpur', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+  }).format(now) + ' MYT';
+  const OFFSET = 8 * 3600 * 1000;
+  const mytMs = now.getTime() + OFFSET;
+  let next7am = Math.floor(mytMs / 86400000) * 86400000 + 7 * 3600 * 1000;
+  if (mytMs >= next7am) next7am += 86400000;
+  const s = Math.max(0, Math.floor((next7am - mytMs) / 1000));
+  document.getElementById('nextSyncCountdown').textContent = `Next 7AM MYT: ${String(Math.floor(s/3600)).padStart(2,'0')}:${String(Math.floor((s%3600)/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+}
+
+function toggleTheme() {
+  const d = document.documentElement.classList.toggle('dark');
+  localStorage.setItem('mb_theme', d ? 'dark' : 'light');
+}
+function toggleAuditDrawer() { document.getElementById('auditDrawer').classList.toggle('hidden'); }
+
+(function init() {
+  if (localStorage.getItem('mb_theme') === 'light') document.documentElement.classList.remove('dark');
+  tickClock();
+  setInterval(tickClock, 1000);
+  reloadJson('init');
+})();
+</script>
+</body>
+</html>
