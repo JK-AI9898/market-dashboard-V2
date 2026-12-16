@@ -3,7 +3,7 @@ name: Update Morning Dashboard
 on:
   schedule:
     - cron: '30 22 * * *' # 22:30 UTC = 6:30 AM SGT/MYT every day
-  workflow_dispatch:       # Lets you trigger a manual refresh anytime
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,13 +16,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -r requirements.txt
+      - name: Install packages
+        run: pip install requests feedparser python-dotenv tzdata
       - name: Fetch data and build dashboard
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           ITICK_API_KEY: ${{ secrets.ITICK_API_KEY }}
         run: |
+          ls -la
           python morning_dashboard.py
           cp dashboard.html index.html
       - name: Save updated dashboard
