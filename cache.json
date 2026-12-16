@@ -1,0 +1,367 @@
+{
+  "us_markets": {
+    "source": "Finnhub (ETF Proxies)",
+    "delayed": false,
+    "items": [
+      {
+        "label": "S&P 500",
+        "ticker": "SPY",
+        "price": 691.74,
+        "change": 3.17,
+        "pct_change": 0.4604,
+        "as_of": "2026-12-16 23:10 SGT",
+        "source": "Finnhub",
+        "tag": "PROXY (SPY)",
+        "delayed": false
+      },
+      {
+        "label": "Nasdaq 100 / Comp",
+        "ticker": "QQQ",
+        "price": 635.9,
+        "change": 9.37,
+        "pct_change": 1.4955,
+        "as_of": "2026-12-16 23:10 SGT",
+        "source": "Finnhub",
+        "tag": "PROXY (QQQ)",
+        "delayed": false
+      },
+      {
+        "label": "Dow Jones",
+        "ticker": "DIA",
+        "price": 476.92,
+        "change": -0.64,
+        "pct_change": -0.134,
+        "as_of": "2026-12-16 23:10 SGT",
+        "source": "Finnhub",
+        "tag": "PROXY (DIA)",
+        "delayed": false
+      },
+      {
+        "label": "US Dollar Index (DXY)",
+        "ticker": "UUP",
+        "price": 30.42,
+        "change": 0.16,
+        "pct_change": 0.5288,
+        "as_of": "2026-12-16 23:10 SGT",
+        "source": "Finnhub",
+        "tag": "PROXY (UUP)",
+        "delayed": false
+      },
+      {
+        "label": "Gold (XAU/USD)",
+        "ticker": "GLD",
+        "price": 332.55,
+        "change": -6.58,
+        "pct_change": -1.9403,
+        "as_of": "2026-12-16 23:11 SGT",
+        "source": "Finnhub",
+        "tag": "PROXY (GLD)",
+        "delayed": false
+      }
+    ],
+    "partial_errors": [],
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "fetched_at": "2026-12-16 23:11 SGT"
+  },
+  "macro": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "delayed": true,
+    "items": [
+      {
+        "id": "DGS2",
+        "label": "US 2Y Treasury Yield",
+        "value": 4.72,
+        "change_bps": -2.000000000000046,
+        "as_of": "2026-12-14",
+        "frequency": "Daily",
+        "unit": "%"
+      },
+      {
+        "id": "DGS10",
+        "label": "US 10Y Treasury Yield",
+        "value": 4.86,
+        "change_bps": -1.9999999999999574,
+        "as_of": "2026-12-14",
+        "frequency": "Daily",
+        "unit": "%"
+      },
+      {
+        "id": "FEDFUNDS",
+        "label": "Fed Funds Effective Rate",
+        "value": 3.88,
+        "change_bps": 0.0,
+        "as_of": "2026-11-01",
+        "frequency": "Monthly",
+        "unit": "%"
+      }
+    ],
+    "spread_10y_2y": 0.14000000000000057,
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "fetched_at": "2026-12-16 23:11 SGT"
+  },
+  "sgx": {
+    "source": "SGX Unofficial JSON (Delayed)",
+    "delayed": true,
+    "index": null,
+    "items": [
+      {
+        "code": "D05",
+        "name": "DBS",
+        "price": 60.8,
+        "change": -0.23,
+        "pct_change": -0.377,
+        "volume": 6382.12,
+        "tag": "DELAYED"
+      },
+      {
+        "code": "O39",
+        "name": "OCBC Bank",
+        "price": 24.75,
+        "change": 0.15,
+        "pct_change": 0.61,
+        "volume": 7031.55,
+        "tag": "DELAYED"
+      },
+      {
+        "code": "U11",
+        "name": "UOB",
+        "price": 34.0,
+        "change": 0.16,
+        "pct_change": 0.473,
+        "volume": 3733.48,
+        "tag": "DELAYED"
+      },
+      {
+        "code": "Z74",
+        "name": "Singtel",
+        "price": 4.24,
+        "change": 0.0,
+        "pct_change": 0.0,
+        "volume": 44728.2,
+        "tag": "DELAYED"
+      },
+      {
+        "code": "U96",
+        "name": "Sembcorp Ind",
+        "price": 6.27,
+        "change": 0.1,
+        "pct_change": 1.621,
+        "volume": 7754.4,
+        "tag": "DELAYED"
+      }
+    ],
+    "notes": [
+      "STI backup failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Esti&i=d&d1=20261126&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7932acd3f2d0>, 'Connection to stooq.com timed out. (connect timeout=15)'))"
+    ],
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "fetched_at": "2026-12-16 23:12 SGT"
+  },
+  "us_news": {
+    "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
+    "delayed": false,
+    "items": [
+      {
+        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+        "source": "CNBC",
+        "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+        "ts": 1797415923.0,
+        "published_sgt": "2026-12-16 18:12 SGT",
+        "score": 17.5
+      },
+      {
+        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "source": "CNBC Finance",
+        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+        "ts": 1797366866.0,
+        "published_sgt": "2026-12-16 04:34 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+        "source": "Reuters",
+        "summary": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive  Reuters",
+        "ts": 1797362362.0,
+        "published_sgt": "2026-12-16 03:19 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "source": "CNBC Economy",
+        "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+        "ts": 1796838075.0,
+        "published_sgt": "2026-12-10 01:41 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "source": "CNBC Economy",
+        "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+        "ts": 1796364217.0,
+        "published_sgt": "2026-12-04 14:03 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+        "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+        "source": "CNBC",
+        "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+        "ts": 1797422401.0,
+        "published_sgt": "2026-12-16 20:00 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "ts": 1796857152.0,
+        "published_sgt": "2026-12-10 06:59 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+        "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+        "source": "CNBC Finance",
+        "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+        "ts": 1796855466.0,
+        "published_sgt": "2026-12-10 06:31 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+        "source": "CNBC Economy",
+        "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+        "ts": 1796786159.0,
+        "published_sgt": "2026-12-09 11:15 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+        "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+        "ts": 1797432180.0,
+        "published_sgt": "2026-12-16 22:43 SGT",
+        "score": 8.5
+      }
+    ],
+    "notes": [],
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "fetched_at": "2026-12-16 23:12 SGT"
+  },
+  "sgmy_news": {
+    "source": "RSS (CNA / Straits Times / Malay Mail)",
+    "delayed": false,
+    "items": [
+      {
+        "title": "Singapore’s three data centre REITs fall amid growing doubts over AI spending",
+        "url": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending",
+        "source": "Straits Times Biz",
+        "summary": "<p>Keppel DC REIT fell 2.45%, while Digital Core REIT shed 1.18% and NTT DC REIT lost 0.55%.</p>",
+        "ts": 1797416700.0,
+        "published_sgt": "2026-12-16 18:25 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "Bold moves help Castlery stay profitable amid US trade tariffs",
+        "url": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
+        "source": "Straits Times Biz",
+        "summary": "<p>The Singapore furniture brand taps dual supply chains as it expands overseas, including in America.</p>",
+        "ts": 1797372000.0,
+        "published_sgt": "2026-12-16 06:00 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
+        "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah",
+        "source": "Straits Times Biz",
+        "summary": "<p>Indonesia’s central bank has raised the benchmark rate by 150 basis points since May.</p>",
+        "ts": 1797416100.0,
+        "published_sgt": "2026-12-16 18:15 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "From upcycled Christmas trees to festive street lights: Residents spread cheer in their neighbourhoods",
+        "url": "https://www.channelnewsasia.com/singapore/upcycled-christmas-trees-festive-street-lights-neighbourhoods-6719811",
+        "source": "CNA Singapore",
+        "summary": "Residents in Bedok Reservoir and Seletar Hills are finding ways to bring their communities closer together this festive season.",
+        "ts": 1797412472.0,
+        "published_sgt": "2026-12-16 17:14 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Singapore REITs are down nearly 20% amid higher interest rates in 2026. Should investors still buy?",
+        "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy",
+        "source": "Straits Times Biz",
+        "summary": "<p>Analysts caution against buying the entire sector, urging investors to be selective.</p>",
+        "ts": 1797329100.0,
+        "published_sgt": "2026-12-15 18:05 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Indonesian police probe locals who helped Malaysian fugitive Devid Udin evade arrest",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/indonesian-police-probe-locals-who-helped-malaysian-fugitive-devid-udin-evade-arrest/247448",
+        "source": "Malay Mail MY",
+        "summary": "JAKARTA, Dec 16 — Indonesian police are investigating the local connections of Malaysian fugitive Devid Udin, including...",
+        "ts": 1797417780.0,
+        "published_sgt": "2026-12-16 18:43 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Sedition Act review: Protection of royal institution remains paramount, says Putrajaya",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/sedition-act-review-protection-of-royal-institution-remains-paramount-says-putrajaya/247435",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 16 — The federal government will ensure the royal institution remains strictly protected as it explore...",
+        "ts": 1797412680.0,
+        "published_sgt": "2026-12-16 17:18 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "China's economy limps towards year-end as trade risks mount",
+        "url": "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491",
+        "source": "CNA Asia",
+        "summary": "Weak consumer spending, a prolonged property slump and falling investment are leaving China increasingly dependent on exports at a time of mounting global trade tensions.",
+        "ts": 1797383804.0,
+        "published_sgt": "2026-12-16 09:16 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Bankers who rode Asia data centre boom brace themselves for sharp slowdown",
+        "url": "https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+        "source": "Straits Times Biz",
+        "summary": "<p>Banks expect slower loan growth in 2027, fewer data centre deals, and tougher lending terms.</p>",
+        "ts": 1797382320.0,
+        "published_sgt": "2026-12-16 08:52 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700",
+        "url": "https://www.channelnewsasia.com/singapore/meta-remove-accounts-spf-intelligence-scam-6717226",
+        "source": "CNA Singapore",
+        "summary": "The Singapore police shared information with Meta as part of a wider international operation this month targeting scam networks mainly operating from Myanmar and the infrastructure they rely on.",
+        "ts": 1797423720.0,
+        "published_sgt": "2026-12-16 20:22 SGT",
+        "score": 7.0
+      }
+    ],
+    "notes": [],
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "fetched_at": "2026-12-16 23:12 SGT"
+  }
+}

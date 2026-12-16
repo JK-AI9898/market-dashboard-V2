@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Market Brief — 2026-12-16 23:12 SGT</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --up: #15803d;
+    --down: #b91c1c;
+    --warn-bg: #fef3c7;
+    --warn-fg: #92400e;
+    --err-bg: #fee2e2;
+    --err-fg: #991b1b;
+    --info-bg: #eff6ff;
+    --info-fg: #1e40af;
+    --accent: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263244;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --up: #4ade80;
+      --down: #f87171;
+      --warn-bg: #451a03;
+      --warn-fg: #fcd34d;
+      --err-bg: #450a0a;
+      --err-fg: #fca5a5;
+      --info-bg: #172554;
+      --info-fg: #93c5fd;
+      --accent: #60a5fa;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --border: #263244;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --up: #4ade80;
+    --down: #f87171;
+    --warn-bg: #451a03;
+    --warn-fg: #fcd34d;
+    --err-bg: #450a0a;
+    --err-fg: #fca5a5;
+    --info-bg: #172554;
+    --info-fg: #93c5fd;
+    --accent: #60a5fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  header h1 { margin: 0; font-size: 1.2rem; letter-spacing: -0.01em; }
+  .header-right { display: flex; align-items: center; gap: 12px; font-size: 0.85rem; color: var(--muted); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+  }
+  main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 18px 16px 40px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; }
+  }
+  .region-title {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 6px;
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 18px;
+  }
+  .panel-head { margin-bottom: 12px; }
+  .panel-title-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .panel-head h3 { margin: 0; font-size: 1.02rem; }
+  .panel-meta {
+    margin-top: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+  }
+  .badge-warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .badge-stale { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid currentColor; }
+  .badge-err { background: var(--err-bg); color: var(--err-fg); }
+  .mini-tag {
+    font-size: 0.68rem;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .alert {
+    font-size: 0.82rem;
+    padding: 9px 11px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    word-break: break-word;
+  }
+  .alert-err { background: var(--err-bg); color: var(--err-fg); }
+  .alert-warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .alert-info { background: var(--info-bg); color: var(--info-fg); }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 10px;
+  }
+  .metric-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 11px;
+  }
+  .metric-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+  .metric-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+  .metric-val { font-size: 1.28rem; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .metric-chg { font-size: 0.84rem; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .metric-sub { font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
+  .up { color: var(--up); }
+  .down { color: var(--down); }
+  .flat { color: var(--muted); }
+  .index-banner {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .index-name { font-weight: 700; font-size: 0.95rem; }
+  .index-nums { text-align: right; }
+  .index-val { font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tbl-sub { font-size: 0.75rem; color: var(--muted); }
+  .news-list { list-style: none; padding: 0; margin: 0; }
+  .news-item {
+    display: flex;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .news-item:last-child { border-bottom: none; }
+  .news-rank { font-size: 0.78rem; font-weight: 700; color: var(--muted); min-width: 22px; padding-top: 2px; }
+  .news-body a { color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem; }
+  .news-body a:hover { color: var(--accent); text-decoration: underline; }
+  .news-meta { font-size: 0.74rem; color: var(--muted); margin-top: 3px; }
+  footer {
+    text-align: center;
+    font-size: 0.76rem;
+    color: var(--muted);
+    padding: 12px 16px 28px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Morning Market Brief</h1>
+  <div class="header-right">
+    <span>Generated: <strong>2026-12-16 23:12 SGT</strong></span>
+    <button class="theme-btn" id="themeToggle" type="button">Toggle Light/Dark</button>
+  </div>
+</header>
+<main>
+  <div class="region-col">
+    <h2 class="region-title">United States &amp; Macro</h2>
+    <section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>US Markets &amp; Commodities</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>Finnhub (ETF Proxies)</strong></span>
+        <span>Last updated: 2026-12-16 23:11 SGT</span>
+      </div>
+    </div>
+    <div class="cards-grid">
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">S&amp;P 500</span>
+                <span class="mini-tag">PROXY (SPY)</span>
+              </div>
+              <div class="metric-val">691.74</div>
+              <div class="metric-chg up">
+                +3.17 (+0.46%)
+              </div>
+              <div class="metric-sub">2026-12-16 23:10 SGT</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Nasdaq 100 / Comp</span>
+                <span class="mini-tag">PROXY (QQQ)</span>
+              </div>
+              <div class="metric-val">635.90</div>
+              <div class="metric-chg up">
+                +9.37 (+1.50%)
+              </div>
+              <div class="metric-sub">2026-12-16 23:10 SGT</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Dow Jones</span>
+                <span class="mini-tag">PROXY (DIA)</span>
+              </div>
+              <div class="metric-val">476.92</div>
+              <div class="metric-chg down">
+                -0.64 (-0.13%)
+              </div>
+              <div class="metric-sub">2026-12-16 23:10 SGT</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">US Dollar Index (DXY)</span>
+                <span class="mini-tag">PROXY (UUP)</span>
+              </div>
+              <div class="metric-val">30.42</div>
+              <div class="metric-chg up">
+                +0.16 (+0.53%)
+              </div>
+              <div class="metric-sub">2026-12-16 23:10 SGT</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Gold (XAU/USD)</span>
+                <span class="mini-tag">PROXY (GLD)</span>
+              </div>
+              <div class="metric-val">332.55</div>
+              <div class="metric-chg down">
+                -6.58 (-1.94%)
+              </div>
+              <div class="metric-sub">2026-12-16 23:11 SGT</div>
+            </div>
+            </div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>US Macro &amp; Yields</h3>
+        <div class="badges"><span class="badge badge-warn">DELAYED / EOD</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>FRED (Federal Reserve Bank of St. Louis)</strong></span>
+        <span>Last updated: 2026-12-16 23:11 SGT</span>
+      </div>
+    </div>
+    <div class="cards-grid">
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">US 2Y Treasury Yield</span>
+                <span class="mini-tag">DGS2 · Daily</span>
+              </div>
+              <div class="metric-val">4.72%</div>
+              <div class="metric-chg down">-2.0 bps vs prior</div>
+              <div class="metric-sub">Obs date: 2026-12-14</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">US 10Y Treasury Yield</span>
+                <span class="mini-tag">DGS10 · Daily</span>
+              </div>
+              <div class="metric-val">4.86%</div>
+              <div class="metric-chg down">-2.0 bps vs prior</div>
+              <div class="metric-sub">Obs date: 2026-12-14</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Fed Funds Effective Rate</span>
+                <span class="mini-tag">FEDFUNDS · Monthly</span>
+              </div>
+              <div class="metric-val">3.88%</div>
+              <div class="metric-chg flat">0.0 bps vs prior</div>
+              <div class="metric-sub">Obs date: 2026-11-01</div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">10Y – 2Y Spread</span>
+                <span class="mini-tag">COMPUTED</span>
+              </div>
+              <div class="metric-val up">+0.14%</div>
+              <div class="metric-chg up">Normal (+14 bps)</div>
+              <div class="metric-sub">DGS10 minus DGS2</div>
+            </div>
+            </div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Top 10 US Market Headlines</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>RSS (CNBC/MarketWatch) + Finnhub Market News</strong></span>
+        <span>Last updated: 2026-12-16 23:12 SGT</span>
+      </div>
+    </div>
+    <ol class="news-list">
+            <li class="news-item">
+              <span class="news-rank">01</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html" target="_blank" rel="noopener noreferrer">The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead</a>
+                <div class="news-meta">CNBC · 2026-12-16 18:12 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">02</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html" target="_blank" rel="noopener noreferrer">New York Fed President Williams points to more rate hikes, cites AI&#x27;s impact</a>
+                <div class="news-meta">CNBC Finance · 2026-12-16 04:34 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">03</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5" target="_blank" rel="noopener noreferrer">Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters</a>
+                <div class="news-meta">Reuters · 2026-12-16 03:19 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">04</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html" target="_blank" rel="noopener noreferrer">Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again</a>
+                <div class="news-meta">CNBC Economy · 2026-12-10 01:41 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">05</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html" target="_blank" rel="noopener noreferrer">India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise</a>
+                <div class="news-meta">CNBC Economy · 2026-12-04 14:03 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">06</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html" target="_blank" rel="noopener noreferrer">Dems&#x27; bill would pause SpaceX&#x27;s federal funding until Ukraine Starlink probes are complete</a>
+                <div class="news-meta">CNBC · 2026-12-16 20:00 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">07</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html" target="_blank" rel="noopener noreferrer">Peterson: Kevin Warsh isn&#x27;t riding to Wall Street&#x27;s rescue — or doing Trump any favors</a>
+                <div class="news-meta">CNBC Economy · 2026-12-10 06:59 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">08</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html" target="_blank" rel="noopener noreferrer">DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead</a>
+                <div class="news-meta">CNBC Finance · 2026-12-10 06:31 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">09</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html" target="_blank" rel="noopener noreferrer">Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict</a>
+                <div class="news-meta">CNBC Economy · 2026-12-09 11:15 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">10</span>
+              <div class="news-body">
+                <a href="https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple</a>
+                <div class="news-meta">MarketWatch Top · 2026-12-16 22:43 SGT</div>
+              </div>
+            </li>
+            </ol></section>
+  </div>
+  <div class="region-col">
+    <h2 class="region-title">Singapore &amp; Malaysia</h2>
+    <section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>SGX — Singapore</h3>
+        <div class="badges"><span class="badge badge-warn">DELAYED / EOD</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>SGX Unofficial JSON (Delayed)</strong></span>
+        <span>Last updated: 2026-12-16 23:12 SGT</span>
+      </div>
+    </div>
+    <div class="alert alert-info">STI backup failed: HTTPSConnectionPool(host=&#x27;stooq.com&#x27;, port=443): Max retries exceeded with url: /q/d/l/?s=%5Esti&amp;i=d&amp;d1=20261126&amp;d2=20261216 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host=&#x27;stooq.com&#x27;, port=443) at 0x7932acd3f2d0&gt;, &#x27;Connection to stooq.com timed out. (connect timeout=15)&#x27;))</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Counter</th>
+                    <th class="num">Price (SGD)</th>
+                    <th class="num">Chg</th>
+                    <th class="num">% Chg</th>
+                    <th class="num">Volume</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <td><strong>D05</strong><br><span class="tbl-sub">DBS</span></td>
+                  <td class="num">60.80</td>
+                  <td class="num down">-0.23</td>
+                  <td class="num down">-0.38%</td>
+                  <td class="num">6.4K</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>O39</strong><br><span class="tbl-sub">OCBC Bank</span></td>
+                  <td class="num">24.75</td>
+                  <td class="num up">+0.15</td>
+                  <td class="num up">+0.61%</td>
+                  <td class="num">7.0K</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>U11</strong><br><span class="tbl-sub">UOB</span></td>
+                  <td class="num">34.00</td>
+                  <td class="num up">+0.16</td>
+                  <td class="num up">+0.47%</td>
+                  <td class="num">3.7K</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>Z74</strong><br><span class="tbl-sub">Singtel</span></td>
+                  <td class="num">4.24</td>
+                  <td class="num flat">0.00</td>
+                  <td class="num flat">0.00%</td>
+                  <td class="num">44.7K</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>U96</strong><br><span class="tbl-sub">Sembcorp Ind</span></td>
+                  <td class="num">6.27</td>
+                  <td class="num up">+0.10</td>
+                  <td class="num up">+1.62%</td>
+                  <td class="num">7.8K</td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+            </section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Bursa Malaysia</h3>
+        <div class="badges"><span class="badge badge-err">UNAVAILABLE</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>Unavailable</strong></span>
+        <span>Last updated: 2026-12-16 23:12 SGT</span>
+      </div>
+    </div>
+    <div class="alert alert-err"><strong>Data unavailable:</strong> RuntimeError: KLCI Stooq backup failed: HTTPSConnectionPool(host=&#x27;stooq.com&#x27;, port=443): Max retries exceeded with url: /q/d/l/?s=%5Eklci&amp;i=d&amp;d1=20261126&amp;d2=20261216 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host=&#x27;stooq.com&#x27;, port=443) at 0x7932acbfec10&gt;, &#x27;Connection to stooq.com timed out. (connect timeout=15)&#x27;)) | Watchlist skipped: no free official Bursa quote API exists and ITICK_API_KEY is not set. Set ITICK_API_KEY (free tier) or plug in a verified Bursa source.</div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Top 10 SG &amp; MY Headlines</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>RSS (CNA / Straits Times / Malay Mail)</strong></span>
+        <span>Last updated: 2026-12-16 23:12 SGT</span>
+      </div>
+    </div>
+    <ol class="news-list">
+            <li class="news-item">
+              <span class="news-rank">01</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending" target="_blank" rel="noopener noreferrer">Singapore’s three data centre REITs fall amid growing doubts over AI spending</a>
+                <div class="news-meta">Straits Times Biz · 2026-12-16 18:25 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">02</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market" target="_blank" rel="noopener noreferrer">Bold moves help Castlery stay profitable amid US trade tariffs</a>
+                <div class="news-meta">Straits Times Biz · 2026-12-16 06:00 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">03</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah" target="_blank" rel="noopener noreferrer">Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah</a>
+                <div class="news-meta">Straits Times Biz · 2026-12-16 18:15 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">04</span>
+              <div class="news-body">
+                <a href="https://www.channelnewsasia.com/singapore/upcycled-christmas-trees-festive-street-lights-neighbourhoods-6719811" target="_blank" rel="noopener noreferrer">From upcycled Christmas trees to festive street lights: Residents spread cheer in their neighbourhoods</a>
+                <div class="news-meta">CNA Singapore · 2026-12-16 17:14 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">05</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy" target="_blank" rel="noopener noreferrer">Singapore REITs are down nearly 20% amid higher interest rates in 2026. Should investors still buy?</a>
+                <div class="news-meta">Straits Times Biz · 2026-12-15 18:05 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">06</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/malaysia/2026/12/16/indonesian-police-probe-locals-who-helped-malaysian-fugitive-devid-udin-evade-arrest/247448" target="_blank" rel="noopener noreferrer">Indonesian police probe locals who helped Malaysian fugitive Devid Udin evade arrest</a>
+                <div class="news-meta">Malay Mail MY · 2026-12-16 18:43 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">07</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/malaysia/2026/12/16/sedition-act-review-protection-of-royal-institution-remains-paramount-says-putrajaya/247435" target="_blank" rel="noopener noreferrer">Sedition Act review: Protection of royal institution remains paramount, says Putrajaya</a>
+                <div class="news-meta">Malay Mail MY · 2026-12-16 17:18 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">08</span>
+              <div class="news-body">
+                <a href="https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491" target="_blank" rel="noopener noreferrer">China&#x27;s economy limps towards year-end as trade risks mount</a>
+                <div class="news-meta">CNA Asia · 2026-12-16 09:16 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">09</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown" target="_blank" rel="noopener noreferrer">Bankers who rode Asia data centre boom brace themselves for sharp slowdown</a>
+                <div class="news-meta">Straits Times Biz · 2026-12-16 08:52 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">10</span>
+              <div class="news-body">
+                <a href="https://www.channelnewsasia.com/singapore/meta-remove-accounts-spf-intelligence-scam-6717226" target="_blank" rel="noopener noreferrer">Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700</a>
+                <div class="news-meta">CNA Singapore · 2026-12-16 20:22 SGT</div>
+              </div>
+            </li>
+            </ol></section>
+  </div>
+</main>
+<footer>
+  Static snapshot generated offline. No live API calls or API keys are embedded in this file.
+</footer>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("themeToggle");
+    var saved = localStorage.getItem("brief-theme");
+    if (saved) root.setAttribute("data-theme", saved);
+    btn.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") === "dark" ||
+        (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var next = dark ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("brief-theme", next);
+    });
+  })();
+</script>
+</body>
+</html>
