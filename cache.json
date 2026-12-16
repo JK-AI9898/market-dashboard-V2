@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 692.55,
-        "change": 3.98,
-        "pct_change": 0.578,
-        "as_of": "2026-12-16 23:19 SGT",
+        "price": 696.15,
+        "change": 7.58,
+        "pct_change": 1.1008,
+        "as_of": "2026-12-17 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 635.8,
-        "change": 9.27,
-        "pct_change": 1.4796,
-        "as_of": "2026-12-16 23:19 SGT",
+        "price": 638.94,
+        "change": 12.41,
+        "pct_change": 1.9808,
+        "as_of": "2026-12-17 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 477.95,
-        "change": 0.39,
-        "pct_change": 0.0817,
-        "as_of": "2026-12-16 23:19 SGT",
+        "price": 479.43,
+        "change": 1.87,
+        "pct_change": 0.3916,
+        "as_of": "2026-12-17 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 30.44,
-        "change": 0.18,
-        "pct_change": 0.5948,
-        "as_of": "2026-12-16 23:19 SGT",
+        "price": 30.5,
+        "change": 0.24,
+        "pct_change": 0.7931,
+        "as_of": "2026-12-17 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 332.52,
-        "change": -6.61,
-        "pct_change": -1.9491,
-        "as_of": "2026-12-16 23:19 SGT",
+        "price": 335.09,
+        "change": -4.04,
+        "pct_change": -1.1913,
+        "as_of": "2026-12-17 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:20 SGT"
+    "fetched_at": "2026-12-17 06:59 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -72,18 +72,18 @@
       {
         "id": "DGS2",
         "label": "US 2Y Treasury Yield",
-        "value": 4.72,
-        "change_bps": -2.000000000000046,
-        "as_of": "2026-12-14",
+        "value": 4.67,
+        "change_bps": -4.999999999999982,
+        "as_of": "2026-12-15",
         "frequency": "Daily",
         "unit": "%"
       },
       {
         "id": "DGS10",
         "label": "US 10Y Treasury Yield",
-        "value": 4.86,
-        "change_bps": -1.9999999999999574,
-        "as_of": "2026-12-14",
+        "value": 4.84,
+        "change_bps": -2.000000000000046,
+        "as_of": "2026-12-15",
         "frequency": "Daily",
         "unit": "%"
       },
@@ -97,11 +97,11 @@
         "unit": "%"
       }
     ],
-    "spread_10y_2y": 0.14000000000000057,
+    "spread_10y_2y": 0.16999999999999993,
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:20 SGT"
+    "fetched_at": "2026-12-17 06:59 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -160,20 +160,20 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:20 SGT"
+    "fetched_at": "2026-12-17 06:59 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
       {
-        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "source": "CNBC",
-        "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-        "ts": 1797415923.0,
-        "published_sgt": "2026-12-16 18:12 SGT",
-        "score": 17.5
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+        "source": "CNBC Finance",
+        "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+        "ts": 1797461042.0,
+        "published_sgt": "2026-12-17 06:44 SGT",
+        "score": 14.5
       },
       {
         "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -185,13 +185,13 @@
         "score": 13.0
       },
       {
-        "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-        "source": "Reuters",
-        "summary": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive  Reuters",
-        "ts": 1797362362.0,
-        "published_sgt": "2026-12-16 03:19 SGT",
-        "score": 13.0
+        "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+        "source": "CNBC",
+        "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+        "ts": 1797456568.0,
+        "published_sgt": "2026-12-17 05:29 SGT",
+        "score": 11.5
       },
       {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -212,12 +212,21 @@
         "score": 11.5
       },
       {
-        "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-        "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-        "source": "CNBC",
-        "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-        "ts": 1797422401.0,
-        "published_sgt": "2026-12-16 20:00 SGT",
+        "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+        "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+        "ts": 1797461280.0,
+        "published_sgt": "2026-12-17 06:48 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+        "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+        "ts": 1797458040.0,
+        "published_sgt": "2026-12-17 05:54 SGT",
         "score": 10.0
       },
       {
@@ -246,22 +255,13 @@
         "ts": 1796786159.0,
         "published_sgt": "2026-12-09 11:15 SGT",
         "score": 10.0
-      },
-      {
-        "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-        "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
-        "ts": 1797432180.0,
-        "published_sgt": "2026-12-16 22:43 SGT",
-        "score": 8.5
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:20 SGT"
+    "fetched_at": "2026-12-17 06:59 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
@@ -274,7 +274,7 @@
         "summary": "<p>Keppel DC REIT fell 2.45%, while Digital Core REIT shed 1.18% and NTT DC REIT lost 0.55%.</p>",
         "ts": 1797416700.0,
         "published_sgt": "2026-12-16 18:25 SGT",
-        "score": 13.0
+        "score": 11.5
       },
       {
         "title": "Bold moves help Castlery stay profitable amid US trade tariffs",
@@ -283,7 +283,25 @@
         "summary": "<p>The Singapore furniture brand taps dual supply chains as it expands overseas, including in America.</p>",
         "ts": 1797372000.0,
         "published_sgt": "2026-12-16 06:00 SGT",
-        "score": 13.0
+        "score": 11.5
+      },
+      {
+        "title": "Tokenised gold: What investors should know before buying into DBS' new offering",
+        "url": "https://www.channelnewsasia.com/singapore/dbs-physical-gold-token-blockchain-investing-6717731",
+        "source": "CNA Singapore",
+        "summary": "In the first three days after DBS launched tokenised physical gold investments, its retail and wealth customers traded more than S$10 million worth in several thousand transactions, the bank says.",
+        "ts": 1797458400.0,
+        "published_sgt": "2026-12-17 06:00 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "India-Pakistan films and TV dramas find fans across borders, but restrictions limit businesses opportunities",
+        "url": "https://www.channelnewsasia.com/asia/india-pakistan-films-and-tv-dramas-find-fans-across-borders-restrictions-limit-businesses-opportunities-6720281",
+        "source": "CNA Asia",
+        "summary": "Shared cultural and linguistic ties make India and Pakistan natural markets for each other’s dramas and movies. Experts tell CNA that while cross-border content deals make commercial sense, restrictions are limiting business opportunities and prompting companies to seek growth in other markets.&nbsp",
+        "ts": 1797458400.0,
+        "published_sgt": "2026-12-17 06:00 SGT",
+        "score": 8.5
       },
       {
         "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
@@ -292,24 +310,6 @@
         "summary": "<p>Indonesia’s central bank has raised the benchmark rate by 150 basis points since May.</p>",
         "ts": 1797416100.0,
         "published_sgt": "2026-12-16 18:15 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Singapore REITs are down nearly 20% amid higher interest rates in 2026. Should investors still buy?",
-        "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy",
-        "source": "Straits Times Biz",
-        "summary": "<p>Analysts caution against buying the entire sector, urging investors to be selective.</p>",
-        "ts": 1797329100.0,
-        "published_sgt": "2026-12-15 18:05 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Indonesian police probe locals who helped Malaysian fugitive Devid Udin evade arrest",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/indonesian-police-probe-locals-who-helped-malaysian-fugitive-devid-udin-evade-arrest/247448",
-        "source": "Malay Mail MY",
-        "summary": "JAKARTA, Dec 16 — Indonesian police are investigating the local connections of Malaysian fugitive Devid Udin, including...",
-        "ts": 1797417780.0,
-        "published_sgt": "2026-12-16 18:43 SGT",
         "score": 8.5
       },
       {
@@ -322,39 +322,39 @@
         "score": 8.5
       },
       {
-        "title": "China's economy limps towards year-end as trade risks mount",
-        "url": "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491",
+        "title": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home",
+        "url": "https://www.channelnewsasia.com/commentary/philippines-marcos-jr-asean-investment-fdi-6719991",
         "source": "CNA Asia",
-        "summary": "Weak consumer spending, a prolonged property slump and falling investment are leaving China increasingly dependent on exports at a time of mounting global trade tensions.",
-        "ts": 1797383804.0,
-        "published_sgt": "2026-12-16 09:16 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Bankers who rode Asia data centre boom brace themselves for sharp slowdown",
-        "url": "https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
-        "source": "Straits Times Biz",
-        "summary": "<p>Banks expect slower loan growth in 2027, fewer data centre deals, and tougher lending terms.</p>",
-        "ts": 1797382320.0,
-        "published_sgt": "2026-12-16 08:52 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700",
-        "url": "https://www.channelnewsasia.com/singapore/meta-remove-accounts-spf-intelligence-scam-6717226",
-        "source": "CNA Singapore",
-        "summary": "The Singapore police shared information with Meta as part of a wider international operation this month targeting scam networks mainly operating from Myanmar and the infrastructure they rely on.",
-        "ts": 1797423720.0,
-        "published_sgt": "2026-12-16 20:22 SGT",
+        "summary": "The Philippines has secured regional agreements against a backdrop of weak economic growth. Turning them into real gains requires reliable public services and sustained follow-through, says this academic.",
+        "ts": 1797458400.0,
+        "published_sgt": "2026-12-17 06:00 SGT",
         "score": 7.0
       },
       {
-        "title": "Kedai Emas Sri Semantan gold scheme draws 113 police reports, losses near RM2m",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/kedai-emas-sri-semantan-gold-scheme-draws-113-police-reports-losses-near-rm2m/247455",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 16 — A total of 113 police reports have been received to date, with a total loss of RM1,936,097.99 rel...",
-        "ts": 1797420420.0,
-        "published_sgt": "2026-12-16 19:27 SGT",
+        "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+        "url": "https://www.channelnewsasia.com/business/meta-bringing-ai-token-budgets-in-january-rein-in-costs-information-reports-6721556",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1797458093.0,
+        "published_sgt": "2026-12-17 05:54 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Robinhood seeks US regulatory approval for national trust bank",
+        "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1797454367.0,
+        "published_sgt": "2026-12-17 04:52 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "US Justice Department breached as part of AI-powered hacking wave",
+        "url": "https://www.channelnewsasia.com/business/us-justice-department-breached-part-ai-powered-hacking-wave-6721296",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1797446825.0,
+        "published_sgt": "2026-12-17 02:47 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:20 SGT"
+    "fetched_at": "2026-12-17 06:59 SGT"
   }
 }
