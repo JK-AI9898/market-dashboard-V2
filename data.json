@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "2.0-10-tickers",
+  "meta": {
+    "syncedAtUTC": "2026-12-16T15:33:00Z",
+    "syncedAtMYT": "2026-12-16 23:33:00 MYT",
+    "lastLane": "all",
+    "trigger": "verified_dec16_seed",
+    "durationMs": 0,
+    "errors": []
+  },
+  "markets": {
+    "sp500": {
+      "id": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "unit": "pts",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/%5EGSPC",
+      "price": 6917.31,
+      "prevClose": 6893.46,
+      "absChange": 23.85,
+      "pctChange": 0.35,
+      "spark": [
+        6893.46,
+        6917.31
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Google Finance (Live)",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "nasdaq": {
+      "id": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "Nasdaq Composite",
+      "unit": "pts",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/%5EIXIC",
+      "price": 23232.53,
+      "prevClose": 23106.43,
+      "absChange": 126.1,
+      "pctChange": 0.55,
+      "spark": [
+        23106.43,
+        23232.53
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Google Finance (Live)",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "dow": {
+      "id": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones Industrial",
+      "unit": "pts",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/%5EDJI",
+      "price": 47688.45,
+      "prevClose": 47713.51,
+      "absChange": -25.06,
+      "pctChange": -0.05,
+      "spark": [
+        47713.51,
+        47688.45
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Google Finance (Live)",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "xauusd": {
+      "id": "xauusd",
+      "symbol": "XAU/USD",
+      "name": "Spot Gold (XAU/USD)",
+      "unit": "USD/oz",
+      "decimals": 2,
+      "link": "https://www.moomoo.com/currency/XAUUSD-FX",
+      "price": 3639.6,
+      "prevClose": 3703.47,
+      "absChange": -63.87,
+      "pctChange": -1.72,
+      "spark": [
+        3703.47,
+        3639.6
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Investing.com Spot XAU/USD",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "dxy": {
+      "id": "dxy",
+      "symbol": "DX-Y.NYB",
+      "name": "US Dollar Index (DXY)",
+      "unit": "idx",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/DX-Y.NYB",
+      "price": 106.32,
+      "prevClose": 105.72,
+      "absChange": 0.6,
+      "pctChange": 0.57,
+      "spark": [
+        105.72,
+        106.32
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Investing.com DXY",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "vix": {
+      "id": "vix",
+      "symbol": "^VIX",
+      "name": "CBOE Volatility Index",
+      "unit": "idx",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/%5EVIX",
+      "price": 24.68,
+      "prevClose": 25.4,
+      "absChange": -0.72,
+      "pctChange": -2.83,
+      "spark": [
+        25.4,
+        24.68
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Google Finance (Live)",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "cocoa": {
+      "id": "cocoa",
+      "symbol": "COCOA",
+      "name": "US Cocoa Futures",
+      "unit": "USD/MT",
+      "decimals": 2,
+      "link": "https://tradingeconomics.com/commodity/cocoa",
+      "price": 5147.0,
+      "prevClose": 5174.0,
+      "absChange": -27.0,
+      "pctChange": -0.52,
+      "spark": [
+        5174.0,
+        5147.0
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Investing.com US Cocoa",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "fcpo": {
+      "id": "fcpo",
+      "symbol": "FCPO",
+      "name": "Crude Palm Oil (FCPO)",
+      "unit": "MYR/MT",
+      "decimals": 2,
+      "link": "https://tradingeconomics.com/commodity/palm-oil",
+      "price": 4384.0,
+      "prevClose": 4336.0,
+      "absChange": 48.0,
+      "pctChange": 1.11,
+      "spark": [
+        4336.0,
+        4384.0
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Trading Economics FCPO",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "wti": {
+      "id": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude Oil",
+      "unit": "USD/bbl",
+      "decimals": 2,
+      "link": "https://finance.yahoo.com/quote/CL%3DF",
+      "price": 78.1,
+      "prevClose": 76.08,
+      "absChange": 2.02,
+      "pctChange": 2.66,
+      "spark": [
+        76.08,
+        78.1
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Trading Economics WTI",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    },
+    "us10y": {
+      "id": "us10y",
+      "symbol": "^TNX",
+      "name": "US 10Y Bond Yield",
+      "unit": "%",
+      "decimals": 3,
+      "link": "https://finance.yahoo.com/quote/%5ETNX",
+      "price": 4.879,
+      "prevClose": 4.84,
+      "absChange": 0.039,
+      "pctChange": 0.81,
+      "spark": [
+        4.84,
+        4.879
+      ],
+      "asOfDate": "2026-12-16",
+      "source": "Trading Economics US 10Y",
+      "status": "LIVE",
+      "updatedAt": "2026-12-16 23:33 MYT"
+    }
+  },
+  "news": [
+    {
+      "rank": 1,
+      "title": "Wall Street edges higher as S&P 500 rebounds above 6,917 and VIX eases to 24.68",
+      "source": "Market Brief",
+      "publishedAt": "2026-12-16T15:30:00Z",
+      "link": "https://finance.yahoo.com/",
+      "takeaway": "Run GitHub Actions once to stream live Top 10 RSS headlines",
+      "impact": "HIGH"
+    },
+    {
+      "rank": 2,
+      "title": "Spot Gold (XAU/USD) slips 1.72% to $3,639.60 as DXY firms to 106.32 and US 10Y holds 4.879%",
+      "source": "Market Brief",
+      "publishedAt": "2026-12-16T15:15:00Z",
+      "link": "https://www.moomoo.com/currency/XAUUSD-FX",
+      "takeaway": "Firmer US dollar and elevated Treasury yields pressure bullion",
+      "impact": "HIGH"
+    },
+    {
+      "rank": 3,
+      "title": "Malaysian palm oil (FCPO) rises to MYR 4,384/MT on seasonal output declines while US Cocoa eases to $5,147/MT",
+      "source": "Market Brief",
+      "publishedAt": "2026-12-16T14:50:00Z",
+      "link": "https://tradingeconomics.com/commodity/palm-oil",
+      "takeaway": "WTI crude climbs 2.66% to $78.10/bbl",
+      "impact": "HIGH"
+    }
+  ]
+}
