@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 691.74,
-        "change": 3.17,
-        "pct_change": 0.4604,
-        "as_of": "2026-12-16 23:10 SGT",
+        "price": 692.55,
+        "change": 3.98,
+        "pct_change": 0.578,
+        "as_of": "2026-12-16 23:19 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 635.9,
-        "change": 9.37,
-        "pct_change": 1.4955,
-        "as_of": "2026-12-16 23:10 SGT",
+        "price": 635.8,
+        "change": 9.27,
+        "pct_change": 1.4796,
+        "as_of": "2026-12-16 23:19 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 476.92,
-        "change": -0.64,
-        "pct_change": -0.134,
-        "as_of": "2026-12-16 23:10 SGT",
+        "price": 477.95,
+        "change": 0.39,
+        "pct_change": 0.0817,
+        "as_of": "2026-12-16 23:19 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 30.42,
-        "change": 0.16,
-        "pct_change": 0.5288,
-        "as_of": "2026-12-16 23:10 SGT",
+        "price": 30.44,
+        "change": 0.18,
+        "pct_change": 0.5948,
+        "as_of": "2026-12-16 23:19 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 332.55,
-        "change": -6.58,
-        "pct_change": -1.9403,
-        "as_of": "2026-12-16 23:11 SGT",
+        "price": 332.52,
+        "change": -6.61,
+        "pct_change": -1.9491,
+        "as_of": "2026-12-16 23:19 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:11 SGT"
+    "fetched_at": "2026-12-16 23:20 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -101,7 +101,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:11 SGT"
+    "fetched_at": "2026-12-16 23:20 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -155,12 +155,12 @@
       }
     ],
     "notes": [
-      "STI backup failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Esti&i=d&d1=20261126&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7932acd3f2d0>, 'Connection to stooq.com timed out. (connect timeout=15)'))"
+      "STI backup failed: Stooq returned non-CSV/empty payload for '^sti': '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T'"
     ],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:12 SGT"
+    "fetched_at": "2026-12-16 23:20 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
@@ -261,7 +261,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:12 SGT"
+    "fetched_at": "2026-12-16 23:20 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
@@ -295,15 +295,6 @@
         "score": 10.0
       },
       {
-        "title": "From upcycled Christmas trees to festive street lights: Residents spread cheer in their neighbourhoods",
-        "url": "https://www.channelnewsasia.com/singapore/upcycled-christmas-trees-festive-street-lights-neighbourhoods-6719811",
-        "source": "CNA Singapore",
-        "summary": "Residents in Bedok Reservoir and Seletar Hills are finding ways to bring their communities closer together this festive season.",
-        "ts": 1797412472.0,
-        "published_sgt": "2026-12-16 17:14 SGT",
-        "score": 10.0
-      },
-      {
         "title": "Singapore REITs are down nearly 20% amid higher interest rates in 2026. Should investors still buy?",
         "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy",
         "source": "Straits Times Biz",
@@ -322,12 +313,12 @@
         "score": 8.5
       },
       {
-        "title": "Sedition Act review: Protection of royal institution remains paramount, says Putrajaya",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/sedition-act-review-protection-of-royal-institution-remains-paramount-says-putrajaya/247435",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 16 — The federal government will ensure the royal institution remains strictly protected as it explore...",
-        "ts": 1797412680.0,
-        "published_sgt": "2026-12-16 17:18 SGT",
+        "title": "From upcycled Christmas trees to festive street lights: Residents spread cheer in their neighbourhoods",
+        "url": "https://www.channelnewsasia.com/singapore/upcycled-christmas-trees-festive-street-lights-neighbourhoods-6719811",
+        "source": "CNA Singapore",
+        "summary": "Residents in Bedok Reservoir and Seletar Hills are finding ways to bring their communities closer together this festive season.",
+        "ts": 1797412472.0,
+        "published_sgt": "2026-12-16 17:14 SGT",
         "score": 8.5
       },
       {
@@ -356,12 +347,21 @@
         "ts": 1797423720.0,
         "published_sgt": "2026-12-16 20:22 SGT",
         "score": 7.0
+      },
+      {
+        "title": "Kedai Emas Sri Semantan gold scheme draws 113 police reports, losses near RM2m",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/16/kedai-emas-sri-semantan-gold-scheme-draws-113-police-reports-losses-near-rm2m/247455",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 16 — A total of 113 police reports have been received to date, with a total loss of RM1,936,097.99 rel...",
+        "ts": 1797420420.0,
+        "published_sgt": "2026-12-16 19:27 SGT",
+        "score": 7.0
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-16 23:12 SGT"
+    "fetched_at": "2026-12-16 23:20 SGT"
   }
 }
