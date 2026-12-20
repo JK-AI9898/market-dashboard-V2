@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-20 06:56 SGT"
+    "fetched_at": "2026-12-21 07:08 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -101,7 +101,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-20 06:56 SGT"
+    "fetched_at": "2026-12-21 07:08 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -160,7 +160,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-20 06:56 SGT"
+    "fetched_at": "2026-12-21 07:08 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
@@ -173,34 +173,7 @@
         "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
         "ts": 1797623660.0,
         "published_sgt": "2026-12-19 03:54 SGT",
-        "score": 16.0
-      },
-      {
-        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-        "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-        "ts": 1797708660.0,
-        "published_sgt": "2026-12-20 03:31 SGT",
         "score": 13.0
-      },
-      {
-        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-        "source": "CNBC Finance",
-        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-        "ts": 1797613862.0,
-        "published_sgt": "2026-12-19 01:11 SGT",
-        "score": 13.0
-      },
-      {
-        "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-        "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-        "ts": 1797688800.0,
-        "published_sgt": "2026-12-19 22:00 SGT",
-        "score": 11.5
       },
       {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -212,30 +185,39 @@
         "score": 11.5
       },
       {
+        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "source": "CNBC",
+        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "ts": 1797788394.0,
+        "published_sgt": "2026-12-21 01:39 SGT",
+        "score": 10.0
+      },
+      {
         "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
         "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "source": "MarketWatch Top",
-        "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-        "ts": 1797715800.0,
-        "published_sgt": "2026-12-20 05:30 SGT",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1797786300.0,
+        "published_sgt": "2026-12-21 01:05 SGT",
         "score": 10.0
       },
       {
-        "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-        "source": "Reuters",
-        "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute  Reuters",
-        "ts": 1797640453.0,
-        "published_sgt": "2026-12-19 08:34 SGT",
+        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+        "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+        "ts": 1797708660.0,
+        "published_sgt": "2026-12-20 03:31 SGT",
         "score": 10.0
       },
       {
-        "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-        "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-        "source": "CNBC",
-        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-        "ts": 1797622291.0,
-        "published_sgt": "2026-12-19 03:31 SGT",
+        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+        "source": "CNBC Finance",
+        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+        "ts": 1797613862.0,
+        "published_sgt": "2026-12-19 01:11 SGT",
         "score": 10.0
       },
       {
@@ -255,18 +237,81 @@
         "ts": 1797366866.0,
         "published_sgt": "2026-12-16 04:34 SGT",
         "score": 10.0
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "ts": 1796857152.0,
+        "published_sgt": "2026-12-10 06:59 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+        "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+        "source": "CNBC Finance",
+        "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+        "ts": 1796855466.0,
+        "published_sgt": "2026-12-10 06:31 SGT",
+        "score": 10.0
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-20 06:56 SGT"
+    "fetched_at": "2026-12-21 07:08 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
+      {
+        "title": "Singapore inflation outlook in focus, banks under pressure",
+        "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+        "source": "Straits Times Biz",
+        "summary": "<p>Private-sector economists have lowered their inflation forecasts for 2027.</p>",
+        "ts": 1797804000.0,
+        "published_sgt": "2026-12-21 06:00 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "Singapore’s F&B squeeze has not curbed some players’ appetite for expansion",
+        "url": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion",
+        "source": "Straits Times Biz",
+        "summary": "<p>But profit margins are slimmer and staffing remains one of their top challenges.</p>",
+        "ts": 1797800400.0,
+        "published_sgt": "2026-12-21 05:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+        "source": "CNA Asia",
+        "summary": "Communications Minister Fahmi Fadzil dismissed claims circulating on social media that money had been stolen from bank accounts through cyber intrusions.",
+        "ts": 1797752931.0,
+        "published_sgt": "2026-12-20 15:48 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Last call for 2026: Your year-end checklist to make every ringgit count",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/21/last-call-for-2026-your-year-end-checklist-to-make-every-ringgit-count/247439",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 21 — With the end of 2026 just ahead of us, there are a few things you may not have checked off your l...",
+        "ts": 1797807600.0,
+        "published_sgt": "2026-12-21 07:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Malaysians’ money is safe in banks, Fahmi says after RM10,000 transfer cap takes effect",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysians-money-is-safe-in-banks-fahmi-says-after-rm10000-transfer-cap-takes-effect/247887",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 20 — No cyberattack on Malaysian banks has so far resulted in customers’ savings being stolen, Communi...",
+        "ts": 1797742920.0,
+        "published_sgt": "2026-12-20 13:02 SGT",
+        "score": 7.0
+      },
       {
         "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
         "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
@@ -274,87 +319,42 @@
         "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
         "ts": 1797717600.0,
         "published_sgt": "2026-12-20 06:00 SGT",
-        "score": 10.0
+        "score": 7.0
       },
       {
-        "title": "Malaysian banks impose temporary US$2,400 limit on some digital payment services amid rising cyberthreats",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
+        "title": "Commentary: PM Anwar ends gruelling political year with a much-needed reprieve",
+        "url": "https://www.channelnewsasia.com/commentary/commentary-pm-anwar-ends-gruelling-political-year-much-needed-reprieve-6727326",
         "source": "CNA Asia",
-        "summary": "The temporary limit applies to DuitNow Transfer, DuitNow QR and Instant Transfer via the Shared ATM Network across all banks and financial institutions.&nbsp;",
-        "ts": 1797671956.0,
-        "published_sgt": "2026-12-19 17:19 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
-        "url": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
-        "source": "CNA Business",
-        "summary": "Reports on the tax savings of major US companies booking profits in Singapore have prompted questions about the new global minimum tax.",
-        "ts": 1797631200.0,
-        "published_sgt": "2026-12-19 06:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
-        "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
-        "source": "CNA Singapore",
-        "summary": "The agency is also exploring whether its forecasting capabilities can be extended to other infectious diseases, as part of efforts to strengthen Singapore's early warning system.",
-        "ts": 1797670800.0,
-        "published_sgt": "2026-12-19 17:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-        "url": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-        "source": "Straits Times Biz",
-        "summary": "<p>Export growth was driven by electronics, petroleum products, scientific equipment, machinery and parts, and palm-based products.</p>",
-        "ts": 1797592440.0,
-        "published_sgt": "2026-12-18 19:14 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "CNA Explains: What happens if you mistakenly transfer money to the wrong PayNow account?",
-        "url": "https://www.channelnewsasia.com/singapore/paynow-mistaken-transfer-wrong-account-6716801",
-        "source": "CNA Business",
-        "summary": "A mistaken PayNow transfer to a recycled mobile number has sparked debate online. What obligations do banks have to help recover the funds, and are unintended recipients legally required to return the money?",
-        "ts": 1797718029.0,
-        "published_sgt": "2026-12-20 06:07 SGT",
+        "summary": "Malaysian Prime Minister Anwar Ibrahim has avoided the collapse of his unity government. He needs to put the time he bought to good use before GE16, says Ariel Tan from the S Rajaratnam School of International Studies.",
+        "ts": 1797804000.0,
+        "published_sgt": "2026-12-21 06:00 SGT",
         "score": 5.5
       },
       {
-        "title": "US mulls AI role in air traffic control: New York Times",
-        "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-        "source": "CNA Business",
-        "summary": "US Federal Aviation Administration officials told AFP that \"any suggestion\" that it is planning to replace air traffic controllers with artificial intelligence was \"categorically false.\"",
-        "ts": 1797698520.0,
-        "published_sgt": "2026-12-20 00:42 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "RM100 SARA for all Malaysians mid-Ramadan, now usable at Fama farmers’ markets, says Fahmi",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/19/rm100-sara-for-all-malaysians-mid-ramadan-now-usable-at-fama-farmers-markets-says-fahmi/247807",
+        "title": "Malaysia’s military on 24/7 cyber watch as national threat level set to rise",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysias-military-on-247-cyber-watch-as-national-threat-level-set-to-rise/247931",
         "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 19 — All Malaysians will receive RM100 each in Sumbangan Asas Rahmah (SARA) assistance in the middle o...",
-        "ts": 1797667740.0,
-        "published_sgt": "2026-12-19 16:09 SGT",
+        "summary": "PUTRAJAYA, Dec 20 — The Malaysian Armed Forces (ATM) is maintaining its highest state of readiness against cyber threats...",
+        "ts": 1797769020.0,
+        "published_sgt": "2026-12-20 20:17 SGT",
         "score": 5.5
       },
       {
-        "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
-        "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-        "source": "CNA Singapore",
-        "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
-        "ts": 1797663660.0,
-        "published_sgt": "2026-12-19 15:01 SGT",
+        "title": "Shipping firm threatens court action over ‘ghost cargo’ blending of Indonesian palm oil at Port Klang",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/shipping-firm-threatens-court-action-over-ghost-cargo-blending-of-indonesian-palm-oil-at-port-klang/247929",
+        "source": "Malay Mail MY",
+        "summary": "PETALING JAYA, Dec 20 — A shipping company has urged the government to tighten inspections of palm oil cargo, and says i...",
+        "ts": 1797767880.0,
+        "published_sgt": "2026-12-20 19:58 SGT",
         "score": 5.5
       },
       {
-        "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
-        "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
-        "source": "CNA Singapore",
-        "summary": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
-        "ts": 1797651300.0,
-        "published_sgt": "2026-12-19 11:35 SGT",
+        "title": "New backdoor into Malaysia? Kelantan maritime authorities uncover suspected migrant-smuggling route via Thailand",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/new-backdoor-into-malaysia-kelantan-maritime-authorities-uncover-suspected-migrant-smuggling-route-via-thailand/247928",
+        "source": "Malay Mail MY",
+        "summary": "PASIR PUTEH, Dec 20 — Swift action by the Malaysian Maritime Enforcement Agency (MMEA) led to the arrest of seven undocu...",
+        "ts": 1797767700.0,
+        "published_sgt": "2026-12-20 19:55 SGT",
         "score": 5.5
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-20 06:56 SGT"
+    "fetched_at": "2026-12-21 07:08 SGT"
   }
 }
