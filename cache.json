@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 727.39,
-        "change": 8.25,
-        "pct_change": 1.1472,
-        "as_of": "2026-12-19 05:00 SGT",
+        "price": 731.48,
+        "change": 4.09,
+        "pct_change": 0.5623,
+        "as_of": "2026-12-22 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 677.9,
-        "change": 10.51,
-        "pct_change": 1.5748,
-        "as_of": "2026-12-19 05:00 SGT",
+        "price": 677.99,
+        "change": 0.09,
+        "pct_change": 0.0133,
+        "as_of": "2026-12-22 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 495.34,
-        "change": 5.11,
-        "pct_change": 1.0424,
-        "as_of": "2026-12-19 05:00 SGT",
+        "price": 497.38,
+        "change": 2.04,
+        "pct_change": 0.4118,
+        "as_of": "2026-12-22 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 30.49,
-        "change": 0.15,
-        "pct_change": 0.4944,
-        "as_of": "2026-12-19 05:00 SGT",
+        "price": 29.69,
+        "change": -0.8,
+        "pct_change": -2.6238,
+        "as_of": "2026-12-22 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 333.99,
-        "change": -5.2,
-        "pct_change": -1.5331,
-        "as_of": "2026-12-19 05:00 SGT",
+        "price": 331.29,
+        "change": -2.7,
+        "pct_change": -0.8084,
+        "as_of": "2026-12-22 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:08 SGT"
+    "fetched_at": "2026-12-22 07:04 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -73,17 +73,17 @@
         "id": "DGS2",
         "label": "US 2Y Treasury Yield",
         "value": 4.81,
-        "change_bps": 9.999999999999964,
-        "as_of": "2026-12-17",
+        "change_bps": 0.0,
+        "as_of": "2026-12-18",
         "frequency": "Daily",
         "unit": "%"
       },
       {
         "id": "DGS10",
         "label": "US 10Y Treasury Yield",
-        "value": 4.99,
-        "change_bps": 8.999999999999986,
-        "as_of": "2026-12-17",
+        "value": 4.98,
+        "change_bps": -0.9999999999999787,
+        "as_of": "2026-12-18",
         "frequency": "Daily",
         "unit": "%"
       },
@@ -97,11 +97,11 @@
         "unit": "%"
       }
     ],
-    "spread_10y_2y": 0.1800000000000006,
+    "spread_10y_2y": 0.17000000000000082,
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:08 SGT"
+    "fetched_at": "2026-12-22 07:04 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -111,46 +111,46 @@
       {
         "code": "D05",
         "name": "DBS",
-        "price": 59.3,
-        "change": -0.26,
-        "pct_change": -0.437,
-        "volume": 9631.76,
+        "price": 60.61,
+        "change": 1.31,
+        "pct_change": 2.209,
+        "volume": 7503.693,
         "tag": "DELAYED"
       },
       {
         "code": "O39",
         "name": "OCBC Bank",
-        "price": 24.34,
-        "change": 0.16,
-        "pct_change": 0.662,
-        "volume": 7246.65,
+        "price": 24.66,
+        "change": 0.32,
+        "pct_change": 1.315,
+        "volume": 4176.283,
         "tag": "DELAYED"
       },
       {
         "code": "U11",
         "name": "UOB",
-        "price": 33.51,
-        "change": 0.26,
-        "pct_change": 0.782,
-        "volume": 3761.78,
+        "price": 34.0,
+        "change": 0.49,
+        "pct_change": 1.462,
+        "volume": 1727.05,
         "tag": "DELAYED"
       },
       {
         "code": "Z74",
         "name": "Singtel",
-        "price": 4.2,
-        "change": 0.03,
-        "pct_change": 0.719,
-        "volume": 42649.3,
+        "price": 4.22,
+        "change": 0.02,
+        "pct_change": 0.476,
+        "volume": 14216.7,
         "tag": "DELAYED"
       },
       {
         "code": "U96",
         "name": "Sembcorp Ind",
-        "price": 6.35,
-        "change": 0.15,
-        "pct_change": 2.419,
-        "volume": 8626.3,
+        "price": 6.38,
+        "change": 0.03,
+        "pct_change": 0.472,
+        "volume": 3385.6,
         "tag": "DELAYED"
       }
     ],
@@ -160,12 +160,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:08 SGT"
+    "fetched_at": "2026-12-22 07:04 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
+      {
+        "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+        "source": "Reuters",
+        "summary": "Wall Street and oil gain as investors eye AI, inflation risks  Reuters",
+        "ts": 1797888963.0,
+        "published_sgt": "2026-12-22 05:36 SGT",
+        "score": 16.0
+      },
+      {
+        "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+        "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+        "ts": 1797890820.0,
+        "published_sgt": "2026-12-22 06:07 SGT",
+        "score": 13.0
+      },
       {
         "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
         "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -176,6 +194,15 @@
         "score": 13.0
       },
       {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1797883200.0,
+        "published_sgt": "2026-12-22 04:00 SGT",
+        "score": 11.5
+      },
+      {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
         "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
         "source": "CNBC Economy",
@@ -183,33 +210,6 @@
         "ts": 1796838075.0,
         "published_sgt": "2026-12-10 01:41 SGT",
         "score": 11.5
-      },
-      {
-        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "source": "CNBC",
-        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-        "ts": 1797788394.0,
-        "published_sgt": "2026-12-21 01:39 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "ts": 1797786300.0,
-        "published_sgt": "2026-12-21 01:05 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-        "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-        "ts": 1797708660.0,
-        "published_sgt": "2026-12-20 03:31 SGT",
-        "score": 10.0
       },
       {
         "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -248,12 +248,12 @@
         "score": 10.0
       },
       {
-        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-        "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-        "source": "CNBC Finance",
-        "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-        "ts": 1796855466.0,
-        "published_sgt": "2026-12-10 06:31 SGT",
+        "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+        "source": "CNBC Economy",
+        "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+        "ts": 1796786159.0,
+        "published_sgt": "2026-12-09 11:15 SGT",
         "score": 10.0
       }
     ],
@@ -261,12 +261,39 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:08 SGT"
+    "fetched_at": "2026-12-22 07:05 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
+      {
+        "title": "From international banking scandals to Megaspeed: Who is veteran investigator Nicky Tan?",
+        "url": "https://www.channelnewsasia.com/singapore/megaspeed-investigator-nicky-tan-nvidia-barings-bank-6729901",
+        "source": "CNA Singapore",
+        "summary": "Before he was tasked by Singapore to examine Megaspeed's affairs, he led probes into Barings Bank's collapse and suspected fraud cases in Mauritius.&nbsp;",
+        "ts": 1797859320.0,
+        "published_sgt": "2026-12-21 21:22 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Bank of Japan likely to raise rates to 2% in 2027, says ex-central bank policymaker",
+        "url": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
+        "source": "Straits Times Biz",
+        "summary": "<p>Headline inflation may accelerate to around 3%, and even exceed that level in coming months.</p>",
+        "ts": 1797841920.0,
+        "published_sgt": "2026-12-21 16:32 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Megaspeed's sharp rise in revenue, assets raises questions over its activities: Singapore's finance ministry",
+        "url": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741",
+        "source": "CNA Singapore",
+        "summary": "Veteran liquidator Nicky Tan Ng Kuang has been appointed as an inspector to investigate the affairs of Megaspeed and three other companies - Monster Investment, Aurica and Luxuriate Your Life.",
+        "ts": 1797820200.0,
+        "published_sgt": "2026-12-21 10:30 SGT",
+        "score": 10.0
+      },
       {
         "title": "Singapore inflation outlook in focus, banks under pressure",
         "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
@@ -274,94 +301,67 @@
         "summary": "<p>Private-sector economists have lowered their inflation forecasts for 2027.</p>",
         "ts": 1797804000.0,
         "published_sgt": "2026-12-21 06:00 SGT",
-        "score": 13.0
+        "score": 10.0
       },
       {
-        "title": "Singapore’s F&B squeeze has not curbed some players’ appetite for expansion",
-        "url": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion",
-        "source": "Straits Times Biz",
-        "summary": "<p>But profit margins are slimmer and staffing remains one of their top challenges.</p>",
-        "ts": 1797800400.0,
-        "published_sgt": "2026-12-21 05:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
-        "source": "CNA Asia",
-        "summary": "Communications Minister Fahmi Fadzil dismissed claims circulating on social media that money had been stolen from bank accounts through cyber intrusions.",
-        "ts": 1797752931.0,
-        "published_sgt": "2026-12-20 15:48 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Last call for 2026: Your year-end checklist to make every ringgit count",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/21/last-call-for-2026-your-year-end-checklist-to-make-every-ringgit-count/247439",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 21 — With the end of 2026 just ahead of us, there are a few things you may not have checked off your l...",
-        "ts": 1797807600.0,
-        "published_sgt": "2026-12-21 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Malaysians’ money is safe in banks, Fahmi says after RM10,000 transfer cap takes effect",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysians-money-is-safe-in-banks-fahmi-says-after-rm10000-transfer-cap-takes-effect/247887",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 20 — No cyberattack on Malaysian banks has so far resulted in customers’ savings being stolen, Communi...",
-        "ts": 1797742920.0,
-        "published_sgt": "2026-12-20 13:02 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
-        "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
+        "title": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
+        "url": "https://www.channelnewsasia.com/singapore/christmas-attractions-shopping-mall-business-tanglin-6724806",
         "source": "CNA Singapore",
-        "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
-        "ts": 1797717600.0,
-        "published_sgt": "2026-12-20 06:00 SGT",
+        "summary": "As Tanglin Mall marks 30 years of its signature snowfall attraction, CNA looks at the business of bringing festive cheer to shoppers - and why the returns may not always be measured in dollars and cents.",
+        "ts": 1797890632.0,
+        "published_sgt": "2026-12-22 06:03 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Smaller festive gatherings drive demand for mini buffets in Singapore",
+        "url": "https://www.channelnewsasia.com/singapore/smaller-festive-gatherings-demand-mini-buffets-6729591",
+        "source": "CNA Singapore",
+        "summary": "Caterers are expanding their menus and rethinking delivery arrangements to meet changing consumer preferences while keeping rising costs in check.",
+        "ts": 1797850826.0,
+        "published_sgt": "2026-12-21 19:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
+        "url": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
+        "source": "Straits Times Biz",
+        "summary": "<p>The Barisan Nasional coalition had said that it has lost confidence in Malaysian PM Anwar Ibrahim.</p>",
+        "ts": 1797842100.0,
+        "published_sgt": "2026-12-21 16:35 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Gold muted as markets await inflation data for Fed rate clues",
+        "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
+        "source": "Straits Times Biz",
+        "summary": "<p>Investors now await the US Personal Consumption Expenditures price index, due on Dec 23.</p>",
+        "ts": 1797831960.0,
+        "published_sgt": "2026-12-21 13:46 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Experience comes at a price: Malaysian SMEs weigh the cost of keeping workers past 60 under National Ageing Blueprint",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/22/experience-comes-at-a-price-malaysian-smes-weigh-the-cost-of-keeping-workers-past-60-under-national-ageing-blueprint/247699",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 22 — As the government rolls out its National Ageing Blueprint (NAB) 2045, small and medium enterprise...",
+        "ts": 1797894000.0,
+        "published_sgt": "2026-12-22 07:00 SGT",
         "score": 7.0
       },
       {
-        "title": "Commentary: PM Anwar ends gruelling political year with a much-needed reprieve",
-        "url": "https://www.channelnewsasia.com/commentary/commentary-pm-anwar-ends-gruelling-political-year-much-needed-reprieve-6727326",
-        "source": "CNA Asia",
-        "summary": "Malaysian Prime Minister Anwar Ibrahim has avoided the collapse of his unity government. He needs to put the time he bought to good use before GE16, says Ariel Tan from the S Rajaratnam School of International Studies.",
-        "ts": 1797804000.0,
-        "published_sgt": "2026-12-21 06:00 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "Malaysia’s military on 24/7 cyber watch as national threat level set to rise",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/malaysias-military-on-247-cyber-watch-as-national-threat-level-set-to-rise/247931",
-        "source": "Malay Mail MY",
-        "summary": "PUTRAJAYA, Dec 20 — The Malaysian Armed Forces (ATM) is maintaining its highest state of readiness against cyber threats...",
-        "ts": 1797769020.0,
-        "published_sgt": "2026-12-20 20:17 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "Shipping firm threatens court action over ‘ghost cargo’ blending of Indonesian palm oil at Port Klang",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/shipping-firm-threatens-court-action-over-ghost-cargo-blending-of-indonesian-palm-oil-at-port-klang/247929",
-        "source": "Malay Mail MY",
-        "summary": "PETALING JAYA, Dec 20 — A shipping company has urged the government to tighten inspections of palm oil cargo, and says i...",
-        "ts": 1797767880.0,
-        "published_sgt": "2026-12-20 19:58 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "New backdoor into Malaysia? Kelantan maritime authorities uncover suspected migrant-smuggling route via Thailand",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/20/new-backdoor-into-malaysia-kelantan-maritime-authorities-uncover-suspected-migrant-smuggling-route-via-thailand/247928",
-        "source": "Malay Mail MY",
-        "summary": "PASIR PUTEH, Dec 20 — Swift action by the Malaysian Maritime Enforcement Agency (MMEA) led to the arrest of seven undocu...",
-        "ts": 1797767700.0,
-        "published_sgt": "2026-12-20 19:55 SGT",
-        "score": 5.5
+        "title": "Bank of Japan's rate-hike push faces political test in 2027",
+        "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1797890539.0,
+        "published_sgt": "2026-12-22 06:02 SGT",
+        "score": 7.0
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:08 SGT"
+    "fetched_at": "2026-12-22 07:05 SGT"
   }
 }
