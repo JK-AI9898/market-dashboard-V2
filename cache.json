@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-25 07:09 SGT"
+    "fetched_at": "2026-12-26 06:59 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -101,7 +101,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-25 07:09 SGT"
+    "fetched_at": "2026-12-26 06:59 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -160,37 +160,37 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-25 07:09 SGT"
+    "fetched_at": "2026-12-26 06:59 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
       {
-        "title": "Wall Street gains, oil dips after US inflation report - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
         "source": "Reuters",
-        "summary": "Wall Street gains, oil dips after US inflation report  Reuters",
-        "ts": 1798062218.0,
-        "published_sgt": "2026-12-24 05:43 SGT",
+        "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation  Reuters",
+        "ts": 1798232166.0,
+        "published_sgt": "2026-12-26 04:56 SGT",
         "score": 13.0
       },
       {
-        "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+        "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
         "source": "Reuters",
-        "summary": "Dollar gains as inflation, growth data back Fed hike bets  Reuters",
-        "ts": 1798055016.0,
-        "published_sgt": "2026-12-24 03:43 SGT",
+        "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
+        "ts": 1798144613.0,
+        "published_sgt": "2026-12-25 04:36 SGT",
         "score": 13.0
       },
       {
-        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-        "source": "CNBC Economy",
-        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-        "ts": 1798038966.0,
-        "published_sgt": "2026-12-23 23:16 SGT",
+        "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+        "source": "Reuters",
+        "summary": "Wall Street higher, dollar dips as Trump to sign chip crackdown  Reuters",
+        "ts": 1798141291.0,
+        "published_sgt": "2026-12-25 03:41 SGT",
         "score": 13.0
       },
       {
@@ -203,6 +203,24 @@
         "score": 13.0
       },
       {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1798230600.0,
+        "published_sgt": "2026-12-26 04:30 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "China's central bank vows to maintain financial market stability - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+        "source": "Reuters",
+        "summary": "China's central bank vows to maintain financial market stability  Reuters",
+        "ts": 1798196780.0,
+        "published_sgt": "2026-12-25 19:06 SGT",
+        "score": 11.5
+      },
+      {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
         "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
         "source": "CNBC Economy",
@@ -212,30 +230,12 @@
         "score": 11.5
       },
       {
-        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-        "source": "Reuters",
-        "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
-        "ts": 1798142513.0,
-        "published_sgt": "2026-12-25 04:01 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
-        "source": "Reuters",
-        "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure  Reuters",
-        "ts": 1798141503.0,
-        "published_sgt": "2026-12-25 03:45 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-        "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
-        "source": "CNBC",
-        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-        "ts": 1798052698.0,
-        "published_sgt": "2026-12-24 03:04 SGT",
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "source": "CNBC Economy",
+        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+        "ts": 1798038966.0,
+        "published_sgt": "2026-12-23 23:16 SGT",
         "score": 10.0
       },
       {
@@ -261,12 +261,93 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-25 07:09 SGT"
+    "fetched_at": "2026-12-26 06:59 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
+      {
+        "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+        "url": "https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1798196890.0,
+        "published_sgt": "2026-12-25 19:08 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Overturned trailer brings southbound traffic near Ipoh to a standstill",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/overturned-trailer-brings-southbound-traffic-near-ipoh-to-a-standstill/248442",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 25 — Motorists travelling along the North-South Expressway near Ipoh faced severe delays today after a...",
+        "ts": 1798175880.0,
+        "published_sgt": "2026-12-25 13:18 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Christmas cheer from the Cabinet as ministers celebrate family, love and Malaysia’s diversity",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/christmas-cheer-from-the-cabinet-as-ministers-celebrate-family-love-and-malaysias-diversity/248434",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 25 — Several Cabinet ministers have extended Christmas greetings to Christians in Malaysia, highlighti...",
+        "ts": 1798173900.0,
+        "published_sgt": "2026-12-25 12:45 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+        "url": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+        "source": "CNA Singapore",
+        "summary": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group’s home appliance and building materials businesses while making a bigger push into online retail.",
+        "ts": 1798236548.0,
+        "published_sgt": "2026-12-26 06:09 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+        "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+        "source": "CNA Singapore",
+        "summary": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unhelpful drivers.",
+        "ts": 1798236000.0,
+        "published_sgt": "2026-12-26 06:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Taiping council says Malaysian elephants Dara, Amoi and Kelat get varied diet at Japan zoo",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/taiping-council-says-malaysian-elephants-dara-amoi-and-kelat-get-varied-diet-at-japan-zoo/248479",
+        "source": "Malay Mail MY",
+        "summary": "IPOH, Dec 25 — The daily diet of three Asian elephants from Malaysia, Dara, Amoi, and Kelat (DAK) at Tennoji Zoo in Osak...",
+        "ts": 1798193760.0,
+        "published_sgt": "2026-12-25 18:16 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+        "source": "CNA Asia",
+        "summary": "Existing users will automatically receive their unique identification numbers via email, while new users must register their biometric information.",
+        "ts": 1798187700.0,
+        "published_sgt": "2026-12-25 16:35 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Christmas across Malaysia brings families together in celebration of faith, love and tradition",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/christmas-across-malaysia-brings-families-together-in-celebration-of-faith-love-and-tradition/248428",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 25 — Christmas celebrations across the country today were marked by church services attended by Christ...",
+        "ts": 1798171800.0,
+        "published_sgt": "2026-12-25 12:10 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Johor retiree loses RM494,000 after scammer claims he is under police investigation",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/johor-retiree-loses-rm494000-after-scammer-claims-he-is-under-police-investigation/248419",
+        "source": "Malay Mail MY",
+        "summary": "BATU PAHAT, Dec 25 — A 67-year-old retiree suffered losses of RM493,996.24 after falling prey to a phone scam. Batu Paha...",
+        "ts": 1798166160.0,
+        "published_sgt": "2026-12-25 10:36 SGT",
+        "score": 7.0
+      },
       {
         "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
         "url": "https://www.channelnewsasia.com/singapore/father-marcus-chew-christmas-youngest-catholic-priest-6735931",
@@ -274,87 +355,6 @@
         "summary": "Reverend Father Marcus Chew spent much of his 20s training to become a Catholic priest. Now 31, he reflects on the experiences that shaped his decision and the joys and challenges of the life he has chosen.",
         "ts": 1798149600.0,
         "published_sgt": "2026-12-25 06:00 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-        "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-        "source": "CNA Business",
-        "summary": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-        "ts": 1798148629.0,
-        "published_sgt": "2026-12-25 05:43 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "From sky-high views to traditional ‘muah chee’, KL offers visitors a different festive experience",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/from-sky-high-views-to-traditional-muah-chee-kl-offers-visitors-a-different-festive-experience/248117",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 25 — Christmas may be celebrated differently across KL, but businesses are finding their own ways to m...",
-        "ts": 1798153200.0,
-        "published_sgt": "2026-12-25 07:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "TikTok buzz, affordable getaways put Batam on Malaysian families’ year-end holiday list",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/tiktok-buzz-affordable-getaways-put-batam-on-malaysian-families-year-end-holiday-list/248338",
-        "source": "Malay Mail MY",
-        "summary": "JOHOR BAHRU, Dec 24 — The year-end school holidays, which coincide with the Christmas public holiday, are being utilised...",
-        "ts": 1798117200.0,
-        "published_sgt": "2026-12-24 21:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Let differences unite, not divide us, Anwar tells Malaysians in Christmas greeting",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/let-differences-unite-not-divide-us-anwar-tells-malaysians-in-christmas-greeting/248372",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 24 — Prime Minister Datuk Seri Anwar Ibrahim has called on Malaysians to continue strengthening the sp...",
-        "ts": 1798105740.0,
-        "published_sgt": "2026-12-24 17:49 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Haircut done but no way to pay: RHB customers caught out by Christmas Eve banking disruptions",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/haircut-done-but-no-way-to-pay-rhb-customers-caught-out-by-christmas-eve-banking-disruptions/248371",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 24 — One customer had already had a haircut, another was waiting for food at a restaurant, while a thi...",
-        "ts": 1798104540.0,
-        "published_sgt": "2026-12-24 17:29 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Domestic Trade Ministry reminds restaurants to comply with price regulations as visitors spike with ECRL",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/domestic-trade-ministry-reminds-restaurants-to-comply-with-price-regulations-as-visitors-spike-with-ecrl/248348",
-        "source": "Malay Mail MY",
-        "summary": "KOTA BHARU, Dec 24 — The Kelantan Ministry of Domestic Trade and Cost of Living (KPDN) has reminded restaurant and eater...",
-        "ts": 1798098120.0,
-        "published_sgt": "2026-12-24 15:42 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Ipoh draws holiday crowds, but parking remains a headache despite manageable traffic",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/ipoh-draws-holiday-crowds-but-parking-remains-a-headache-despite-manageable-traffic/248005",
-        "source": "Malay Mail MY",
-        "summary": "IPOH, Dec 25 — Ipoh has seen an increase in visitors during the year-end holiday season, with popular tourist spots draw...",
-        "ts": 1798153200.0,
-        "published_sgt": "2026-12-25 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "‘Like Oxford Street’: Bukit Bintang draws crowds as festive cheer fills capital",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/25/like-oxford-street-bukit-bintang-draws-crowds-as-festive-cheer-fills-capital/248000",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 25 — For British retiree Martyn Crawley, Kuala Lumpur’s bustling shopping district of Bukit Bintang ha...",
-        "ts": 1798153200.0,
-        "published_sgt": "2026-12-25 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-        "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
-        "source": "CNA Business",
-        "summary": "",
-        "ts": 1798152444.0,
-        "published_sgt": "2026-12-25 06:47 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-25 07:09 SGT"
+    "fetched_at": "2026-12-26 06:59 SGT"
   }
 }
