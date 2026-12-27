@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-27 06:57 SGT"
+    "fetched_at": "2026-12-28 06:59 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -101,7 +101,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-27 06:57 SGT"
+    "fetched_at": "2026-12-28 06:59 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -160,7 +160,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-27 06:57 SGT"
+    "fetched_at": "2026-12-28 06:59 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
@@ -176,15 +176,6 @@
         "score": 13.0
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "ts": 1798310700.0,
-        "published_sgt": "2026-12-27 02:45 SGT",
-        "score": 11.5
-      },
-      {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
         "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
         "source": "CNBC Economy",
@@ -194,12 +185,21 @@
         "score": 11.5
       },
       {
-        "title": "China's central bank vows to maintain financial market stability - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+        "title": "Israel central bank chief to step down nearly two years early - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
         "source": "Reuters",
-        "summary": "China's central bank vows to maintain financial market stability  Reuters",
-        "ts": 1798196780.0,
-        "published_sgt": "2026-12-25 19:06 SGT",
+        "summary": "Israel central bank chief to step down nearly two years early  Reuters",
+        "ts": 1798399912.0,
+        "published_sgt": "2026-12-28 03:31 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1798385400.0,
+        "published_sgt": "2026-12-27 23:30 SGT",
         "score": 10.0
       },
       {
@@ -248,12 +248,12 @@
         "score": 10.0
       },
       {
-        "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
-        "source": "Reuters",
-        "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats  Reuters",
-        "ts": 1798293969.0,
-        "published_sgt": "2026-12-26 22:06 SGT",
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "source": "CNBC Finance",
+        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+        "ts": 1797536459.0,
+        "published_sgt": "2026-12-18 03:40 SGT",
         "score": 8.5
       }
     ],
@@ -261,107 +261,107 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-27 06:57 SGT"
+    "fetched_at": "2026-12-28 06:59 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
       {
-        "title": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391",
-        "source": "CNA Asia",
-        "summary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia’s 114 immigration checkpoints on Saturday morning.",
-        "ts": 1798263660.0,
-        "published_sgt": "2026-12-26 13:41 SGT",
+        "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+        "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+        "source": "CNA Singapore",
+        "summary": "Around 1,160 customers were affected by the cybersecurity incident, with 138 experiencing unauthorised fund transfers, the bank said.",
+        "ts": 1798384620.0,
+        "published_sgt": "2026-12-27 23:17 SGT",
         "score": 11.5
       },
       {
-        "title": "Sabah’s place in Malaysia not up for question, Hajiji says after Manila revives claim",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim/248567",
-        "source": "Malay Mail MY",
-        "summary": "KOTA KINABALU, Dec 26 — Sabah will not recognise any foreign claims over its territory and remains committed to defendin...",
-        "ts": 1798276080.0,
-        "published_sgt": "2026-12-26 17:08 SGT",
+        "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
+        "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381",
+        "source": "CNA Singapore",
+        "summary": "The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.",
+        "ts": 1798388940.0,
+        "published_sgt": "2026-12-28 00:29 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Preserving dialogue, advancing defence cooperation key tests for Singapore as 2027 ADMM chair",
+        "url": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271",
+        "source": "CNA Singapore",
+        "summary": "When Singapore last chaired the ASEAN Defence Ministers' Meeting (ADMM) in 2018, it helped achieve several \"firsts\". But it will take over the chairmanship next year under a markedly different geopolitical landscape, say analysts.",
+        "ts": 1798408800.0,
+        "published_sgt": "2026-12-28 06:00 SGT",
         "score": 8.5
       },
       {
-        "title": "A to Z of investing: Know your stock market lingo before diving in",
-        "url": "https://www.straitstimes.com/business/a-to-z-of-investing-know-your-stock-market-lingo-before-diving-in1",
+        "title": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
+        "url": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
+        "source": "CNA Singapore",
+        "summary": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
+        "ts": 1798408800.0,
+        "published_sgt": "2026-12-28 06:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "No extra payment apps, fee waivers: How you can pay easily in China with UOB",
+        "url": "https://www.straitstimes.com/business/banking/banking-app-fee-waivers-how-to-pay-easily-in-china-uob",
         "source": "Straits Times Biz",
-        "summary": "",
-        "ts": 1798318800.0,
-        "published_sgt": "2026-12-27 05:00 SGT",
-        "score": 7.0
+        "summary": "<p>Customers of the bank can now scan and pay at over 100 million participating merchants via the UOB TMRW app, and enjoy fee waivers and 2% cashback (capped at $50 a month) on eligible UnionPay Credit Card transactions.</p>",
+        "ts": 1798401600.0,
+        "published_sgt": "2026-12-28 04:00 SGT",
+        "score": 8.5
       },
       {
-        "title": "Immigration system back up after nationwide glitch causes massive queues at checkpoints",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561",
+        "title": "MetMalaysia issues severe rain warning for parts of Terengganu, Pahang and Johor until tomorrow",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/27/metmalaysia-issues-severe-rain-warning-for-parts-of-terengganu-pahang-and-johor-until-tomorrow/248633",
         "source": "Malay Mail MY",
-        "summary": "JOHOR BARU, Dec 26 — A nationwide immigration system glitch that knocked out autogates at the country’s checkpoints and...",
-        "ts": 1798271340.0,
-        "published_sgt": "2026-12-26 15:49 SGT",
-        "score": 7.0
+        "summary": "KUALA LUMPUR, Dec 27 — The Malaysian Meteorological Department (MetMalaysia) has issued a severe-level continuous rain w...",
+        "ts": 1798352700.0,
+        "published_sgt": "2026-12-27 14:25 SGT",
+        "score": 8.5
       },
       {
-        "title": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421",
+        "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
         "source": "CNA Asia",
-        "summary": "The Philippines had reiterated its claim over parts of Sabah after seven Filipinos were sentenced to jail in Lahad Datu for firearms and immigration offences.&nbsp;",
-        "ts": 1798270077.0,
-        "published_sgt": "2026-12-26 15:27 SGT",
+        "summary": "While businesses need to beef up cable protection, industry players also urge stricter penalties, stronger enforcement and improved traceability of scrap metal transactions.",
+        "ts": 1798408800.0,
+        "published_sgt": "2026-12-28 06:00 SGT",
         "score": 7.0
       },
       {
-        "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-        "url": "https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
+        "title": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
+        "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
+        "source": "Straits Times Biz",
+        "summary": "<p>Higher US interest rates could push up mortgage repayments here.</p>",
+        "ts": 1798408800.0,
+        "published_sgt": "2026-12-28 06:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027",
+        "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+        "source": "Straits Times Biz",
+        "summary": "<p>From Workplace Fairness Act to more childcare leave, ST outlines seven changes to look out for in 2027.</p>",
+        "ts": 1798405200.0,
+        "published_sgt": "2026-12-28 05:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+        "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
         "source": "CNA Business",
         "summary": "",
-        "ts": 1798196890.0,
-        "published_sgt": "2026-12-25 19:08 SGT",
+        "ts": 1798396622.0,
+        "published_sgt": "2026-12-28 02:37 SGT",
         "score": 7.0
-      },
-      {
-        "title": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight",
-        "url": "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326",
-        "source": "CNA Singapore",
-        "summary": "Drink cartons may not be better for the environment than plastic bottles or metal cans, but they are not subject to a 10-cent deposit fee.",
-        "ts": 1798322400.0,
-        "published_sgt": "2026-12-27 06:00 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "MACC gets three more days to hold Malaysian diplomatic officer in Nepal worker fees graft probe",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/macc-gets-three-more-days-to-hold-malaysian-diplomatic-officer-in-nepal-worker-fees-graft-probe/248558",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 26 — A Malaysian diplomatic officer serving in Nepal has had his remand extended by three more days, u...",
-        "ts": 1798270260.0,
-        "published_sgt": "2026-12-26 15:31 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "Alert-level rain warning for Terengganu, Pahang and Johor until tomorrow, Sarawak next from Monday",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/alert-level-rain-warning-for-terengganu-pahang-and-johor-until-tomorrow-sarawak-next-from-monday/248557",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 26 — Continuous rain at alert level is expected in Terengganu and several areas in Pahang and Johor un...",
-        "ts": 1798269960.0,
-        "published_sgt": "2026-12-26 15:26 SGT",
-        "score": 5.5
-      },
-      {
-        "title": "Army to convene Board of Inquiry into soldier’s death in Kota Tinggi",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/army-to-convene-board-of-inquiry-into-soldiers-death-in-kota-tinggi/248554",
-        "source": "Malay Mail MY",
-        "summary": "KOTA TINGGI, Dec 26 — The Malaysian Army (TDM) will convene a special Board of Inquiry (BOI) to investigate the incident...",
-        "ts": 1798269060.0,
-        "published_sgt": "2026-12-26 15:11 SGT",
-        "score": 5.5
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-27 06:57 SGT"
+    "fetched_at": "2026-12-28 06:59 SGT"
   }
 }
