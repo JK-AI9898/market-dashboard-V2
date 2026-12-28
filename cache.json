@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 740.23,
-        "change": 5.79,
-        "pct_change": 0.7884,
-        "as_of": "2026-12-25 05:00 SGT",
+        "price": 738.58,
+        "change": -1.65,
+        "pct_change": -0.2229,
+        "as_of": "2026-12-29 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 680.84,
-        "change": 3.58,
-        "pct_change": 0.5286,
-        "as_of": "2026-12-25 05:00 SGT",
+        "price": 678.67,
+        "change": -2.17,
+        "pct_change": -0.3187,
+        "as_of": "2026-12-29 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 504.53,
-        "change": 4.36,
-        "pct_change": 0.8717,
-        "as_of": "2026-12-25 05:00 SGT",
+        "price": 504.08,
+        "change": -0.45,
+        "pct_change": -0.0892,
+        "as_of": "2026-12-29 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 29.68,
-        "change": -0.07,
-        "pct_change": -0.2353,
-        "as_of": "2026-12-25 05:00 SGT",
+        "price": 29.78,
+        "change": 0.1,
+        "pct_change": 0.3369,
+        "as_of": "2026-12-29 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 332.44,
-        "change": 1.13,
-        "pct_change": 0.3411,
-        "as_of": "2026-12-25 05:00 SGT",
+        "price": 329.02,
+        "change": -3.42,
+        "pct_change": -1.0288,
+        "as_of": "2026-12-29 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-28 06:59 SGT"
+    "fetched_at": "2026-12-29 07:08 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -74,16 +74,16 @@
         "label": "US 2Y Treasury Yield",
         "value": 4.85,
         "change_bps": -1.0000000000000675,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "frequency": "Daily",
         "unit": "%"
       },
       {
         "id": "DGS10",
         "label": "US 10Y Treasury Yield",
-        "value": 5.02,
-        "change_bps": 0.0,
-        "as_of": "2026-12-22",
+        "value": 5.04,
+        "change_bps": 0.9999999999999787,
+        "as_of": "2026-12-24",
         "frequency": "Daily",
         "unit": "%"
       },
@@ -97,11 +97,11 @@
         "unit": "%"
       }
     ],
-    "spread_10y_2y": 0.16999999999999993,
+    "spread_10y_2y": 0.1900000000000004,
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-28 06:59 SGT"
+    "fetched_at": "2026-12-29 07:08 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -111,46 +111,46 @@
       {
         "code": "D05",
         "name": "DBS",
-        "price": 61.13,
-        "change": 0.29,
-        "pct_change": 0.477,
-        "volume": 1691.17,
+        "price": 61.31,
+        "change": 0.18,
+        "pct_change": 0.294,
+        "volume": 2167.44,
         "tag": "DELAYED"
       },
       {
         "code": "O39",
         "name": "OCBC Bank",
-        "price": 24.86,
-        "change": 0.08,
-        "pct_change": 0.323,
-        "volume": 1535.13,
+        "price": 24.85,
+        "change": -0.01,
+        "pct_change": -0.04,
+        "volume": 3196.75,
         "tag": "DELAYED"
       },
       {
         "code": "U11",
         "name": "UOB",
-        "price": 34.14,
-        "change": 0.14,
-        "pct_change": 0.412,
-        "volume": 741.59,
+        "price": 34.16,
+        "change": 0.02,
+        "pct_change": 0.059,
+        "volume": 1101.46,
         "tag": "DELAYED"
       },
       {
         "code": "Z74",
         "name": "Singtel",
-        "price": 4.27,
-        "change": -0.01,
-        "pct_change": -0.234,
-        "volume": 6375.5,
+        "price": 4.25,
+        "change": -0.02,
+        "pct_change": -0.468,
+        "volume": 5521.7,
         "tag": "DELAYED"
       },
       {
         "code": "U96",
         "name": "Sembcorp Ind",
-        "price": 6.45,
-        "change": 0.04,
-        "pct_change": 0.624,
-        "volume": 2764.7,
+        "price": 6.41,
+        "change": -0.04,
+        "pct_change": -0.62,
+        "volume": 1902.9,
         "tag": "DELAYED"
       }
     ],
@@ -160,12 +160,39 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-28 06:59 SGT"
+    "fetched_at": "2026-12-29 07:08 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
+      {
+        "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+        "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "When picking dividend stocks, look beyond simply the yield",
+        "ts": 1798486260.0,
+        "published_sgt": "2026-12-29 03:31 SGT",
+        "score": 17.5
+      },
+      {
+        "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+        "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+        "ts": 1798481580.0,
+        "published_sgt": "2026-12-29 02:13 SGT",
+        "score": 13.0
+      },
+      {
+        "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "source": "CNBC Finance",
+        "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+        "ts": 1798468405.0,
+        "published_sgt": "2026-12-28 22:33 SGT",
+        "score": 13.0
+      },
       {
         "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
         "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -174,6 +201,24 @@
         "ts": 1797623660.0,
         "published_sgt": "2026-12-19 03:54 SGT",
         "score": 13.0
+      },
+      {
+        "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+        "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+        "ts": 1798491540.0,
+        "published_sgt": "2026-12-29 04:59 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+        "source": "Reuters",
+        "summary": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say  Reuters",
+        "ts": 1798452657.0,
+        "published_sgt": "2026-12-28 18:10 SGT",
+        "score": 11.5
       },
       {
         "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -185,21 +230,21 @@
         "score": 11.5
       },
       {
-        "title": "Israel central bank chief to step down nearly two years early - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+        "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
         "source": "Reuters",
-        "summary": "Israel central bank chief to step down nearly two years early  Reuters",
-        "ts": 1798399912.0,
-        "published_sgt": "2026-12-28 03:31 SGT",
+        "summary": "World stocks under pressure, dollar gains after US strike on Cuba  Reuters",
+        "ts": 1798495105.0,
+        "published_sgt": "2026-12-29 05:58 SGT",
         "score": 10.0
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "ts": 1798385400.0,
-        "published_sgt": "2026-12-27 23:30 SGT",
+        "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+        "source": "CNBC Finance",
+        "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+        "ts": 1798479071.0,
+        "published_sgt": "2026-12-29 01:31 SGT",
         "score": 10.0
       },
       {
@@ -210,58 +255,13 @@
         "ts": 1798038966.0,
         "published_sgt": "2026-12-23 23:16 SGT",
         "score": 10.0
-      },
-      {
-        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-        "source": "CNBC Finance",
-        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-        "ts": 1797613862.0,
-        "published_sgt": "2026-12-19 01:11 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "source": "CNBC Economy",
-        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-        "ts": 1797566283.0,
-        "published_sgt": "2026-12-18 11:58 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "source": "CNBC Finance",
-        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-        "ts": 1797366866.0,
-        "published_sgt": "2026-12-16 04:34 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-        "source": "CNBC Economy",
-        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-        "ts": 1796857152.0,
-        "published_sgt": "2026-12-10 06:59 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-        "source": "CNBC Finance",
-        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-        "ts": 1797536459.0,
-        "published_sgt": "2026-12-18 03:40 SGT",
-        "score": 8.5
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-28 06:59 SGT"
+    "fetched_at": "2026-12-29 07:08 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
@@ -274,7 +274,61 @@
         "summary": "Around 1,160 customers were affected by the cybersecurity incident, with 138 experiencing unauthorised fund transfers, the bank said.",
         "ts": 1798384620.0,
         "published_sgt": "2026-12-27 23:17 SGT",
-        "score": 11.5
+        "score": 10.0
+      },
+      {
+        "title": "Commentary: Japan is remilitarising. It does not mean a return to its militaristic past",
+        "url": "https://www.channelnewsasia.com/commentary/japan-defence-military-china-taiwan-us-6739301",
+        "source": "CNA Asia",
+        "summary": "With a record defence budget and updated national security documents, Japan’s real test is in how military power is held to account, says political scientist Yasuo Takao.",
+        "ts": 1798495200.0,
+        "published_sgt": "2026-12-29 06:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "The three generations of women behind Singapore’s iconic snack brand Tai Sun",
+        "url": "https://www.channelnewsasia.com/luxury/people/tai-sun-singapore-snack-brand-family-business-6737446",
+        "source": "CNA Business",
+        "summary": "What began with Han Yew Lang and her husband roasting peanuts at home has grown into an international snack business. Six decades later, she still goes to work alongside her daughter and granddaughter.",
+        "ts": 1798494850.0,
+        "published_sgt": "2026-12-29 05:54 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Longer waiting times, worried customers at some Maybank branches after cyberattack",
+        "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-customers-long-waiting-times-bank-balance-6739741",
+        "source": "CNA Singapore",
+        "summary": "More than 1,100 Maybank customers were affected by the breach, with unauthorised fund transfers totalling S$227,000.",
+        "ts": 1798466040.0,
+        "published_sgt": "2026-12-28 21:54 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Rehda: Unsold homes in Malaysia do not necessarily signal property oversupply",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/28/rehda-unsold-homes-in-malaysia-do-not-necessarily-signal-property-oversupply/248724",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 28 — The presence of unsold housing stock does not necessarily indicate an oversupply across all housi...",
+        "ts": 1798462800.0,
+        "published_sgt": "2026-12-28 21:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-rts-link-concession-travel-pass-anthony-loke-6739271",
+        "source": "CNA Asia",
+        "summary": "Malaysia’s Transport Ministry&nbsp;is preparing a Cabinet paper on the proposed mechanism for the passes following public feedback over the recently announced fares for the&nbsp;Johor Bahru–Singapore Rapid Transit System (RTS) Link, said Anthony Loke.",
+        "ts": 1798443713.0,
+        "published_sgt": "2026-12-28 15:41 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Anxious customers visit Maybank branches to check accounts after cyberattack",
+        "url": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
+        "source": "Straits Times Biz",
+        "summary": "<p>In a notice put up at Maybank’s NEX branch, customers were told waiting time could reach three hours.</p>",
+        "ts": 1798436494.0,
+        "published_sgt": "2026-12-28 13:41 SGT",
+        "score": 8.5
       },
       {
         "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
@@ -283,78 +337,24 @@
         "summary": "The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.",
         "ts": 1798388940.0,
         "published_sgt": "2026-12-28 00:29 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Preserving dialogue, advancing defence cooperation key tests for Singapore as 2027 ADMM chair",
-        "url": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271",
-        "source": "CNA Singapore",
-        "summary": "When Singapore last chaired the ASEAN Defence Ministers' Meeting (ADMM) in 2018, it helped achieve several \"firsts\". But it will take over the chairmanship next year under a markedly different geopolitical landscape, say analysts.",
-        "ts": 1798408800.0,
-        "published_sgt": "2026-12-28 06:00 SGT",
         "score": 8.5
       },
       {
-        "title": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
-        "url": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
-        "source": "CNA Singapore",
-        "summary": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
-        "ts": 1798408800.0,
-        "published_sgt": "2026-12-28 06:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "No extra payment apps, fee waivers: How you can pay easily in China with UOB",
-        "url": "https://www.straitstimes.com/business/banking/banking-app-fee-waivers-how-to-pay-easily-in-china-uob",
-        "source": "Straits Times Biz",
-        "summary": "<p>Customers of the bank can now scan and pay at over 100 million participating merchants via the UOB TMRW app, and enjoy fee waivers and 2% cashback (capped at $50 a month) on eligible UnionPay Credit Card transactions.</p>",
-        "ts": 1798401600.0,
-        "published_sgt": "2026-12-28 04:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "MetMalaysia issues severe rain warning for parts of Terengganu, Pahang and Johor until tomorrow",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/27/metmalaysia-issues-severe-rain-warning-for-parts-of-terengganu-pahang-and-johor-until-tomorrow/248633",
+        "title": "High-density housing without adequate infrastructure risks property values, legal disputes",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/29/high-density-housing-without-adequate-infrastructure-risks-property-values-legal-disputes/248727",
         "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 27 — The Malaysian Meteorological Department (MetMalaysia) has issued a severe-level continuous rain w...",
-        "ts": 1798352700.0,
-        "published_sgt": "2026-12-27 14:25 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
-        "source": "CNA Asia",
-        "summary": "While businesses need to beef up cable protection, industry players also urge stricter penalties, stronger enforcement and improved traceability of scrap metal transactions.",
-        "ts": 1798408800.0,
-        "published_sgt": "2026-12-28 06:00 SGT",
+        "summary": "KUALA LUMPUR, Dec 29 — High-density housing developments that do not match local infrastructure capacity can harm reside...",
+        "ts": 1798498800.0,
+        "published_sgt": "2026-12-29 07:00 SGT",
         "score": 7.0
       },
       {
-        "title": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
-        "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
-        "source": "Straits Times Biz",
-        "summary": "<p>Higher US interest rates could push up mortgage repayments here.</p>",
-        "ts": 1798408800.0,
-        "published_sgt": "2026-12-28 06:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027",
-        "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
-        "source": "Straits Times Biz",
-        "summary": "<p>From Workplace Fairness Act to more childcare leave, ST outlines seven changes to look out for in 2027.</p>",
-        "ts": 1798405200.0,
-        "published_sgt": "2026-12-28 05:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
-        "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
-        "source": "CNA Business",
-        "summary": "",
-        "ts": 1798396622.0,
-        "published_sgt": "2026-12-28 02:37 SGT",
+        "title": "Housing far from workplaces fuels Klang Valley traffic congestion",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/29/housing-far-from-workplaces-fuels-klang-valley-traffic-congestion/248726",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 29 — The imbalance between residential and commercial development in urban areas has been identified a...",
+        "ts": 1798498800.0,
+        "published_sgt": "2026-12-29 07:00 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-28 06:59 SGT"
+    "fetched_at": "2026-12-29 07:08 SGT"
   }
 }
