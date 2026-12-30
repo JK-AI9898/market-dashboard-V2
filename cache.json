@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 736.27,
-        "change": -2.31,
-        "pct_change": -0.3128,
-        "as_of": "2026-12-30 05:00 SGT",
+        "price": 729.61,
+        "change": -6.66,
+        "pct_change": -0.9046,
+        "as_of": "2026-12-31 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 674.72,
-        "change": -3.95,
-        "pct_change": -0.582,
-        "as_of": "2026-12-30 05:00 SGT",
+        "price": 669.63,
+        "change": -5.09,
+        "pct_change": -0.7544,
+        "as_of": "2026-12-31 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 503.8,
-        "change": -0.28,
-        "pct_change": -0.0555,
-        "as_of": "2026-12-30 05:00 SGT",
+        "price": 498.8,
+        "change": -5.0,
+        "pct_change": -0.9925,
+        "as_of": "2026-12-31 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 29.92,
-        "change": 0.14,
-        "pct_change": 0.4701,
-        "as_of": "2026-12-30 05:00 SGT",
+        "price": 29.96,
+        "change": 0.04,
+        "pct_change": 0.1337,
+        "as_of": "2026-12-31 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 324.24,
-        "change": -4.78,
-        "pct_change": -1.4528,
-        "as_of": "2026-12-30 05:00 SGT",
+        "price": 322.23,
+        "change": -2.01,
+        "pct_change": -0.6199,
+        "as_of": "2026-12-31 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-30 07:00 SGT"
+    "fetched_at": "2026-12-31 07:03 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -74,16 +74,16 @@
         "label": "US 2Y Treasury Yield",
         "value": 4.85,
         "change_bps": 0.0,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "frequency": "Daily",
         "unit": "%"
       },
       {
         "id": "DGS10",
         "label": "US 10Y Treasury Yield",
-        "value": 5.04,
-        "change_bps": 0.0,
-        "as_of": "2026-12-28",
+        "value": 5.07,
+        "change_bps": 3.000000000000025,
+        "as_of": "2026-12-29",
         "frequency": "Daily",
         "unit": "%"
       },
@@ -97,11 +97,11 @@
         "unit": "%"
       }
     ],
-    "spread_10y_2y": 0.1900000000000004,
+    "spread_10y_2y": 0.22000000000000064,
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-30 07:00 SGT"
+    "fetched_at": "2026-12-31 07:03 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -111,46 +111,46 @@
       {
         "code": "D05",
         "name": "DBS",
-        "price": 62.17,
-        "change": 0.86,
-        "pct_change": 1.403,
-        "volume": 2821.25,
+        "price": 61.72,
+        "change": -0.45,
+        "pct_change": -0.724,
+        "volume": 3554.0,
         "tag": "DELAYED"
       },
       {
         "code": "O39",
         "name": "OCBC Bank",
-        "price": 25.17,
-        "change": 0.32,
-        "pct_change": 1.288,
-        "volume": 2576.81,
+        "price": 24.86,
+        "change": -0.31,
+        "pct_change": -1.232,
+        "volume": 5133.22,
         "tag": "DELAYED"
       },
       {
         "code": "U11",
         "name": "UOB",
-        "price": 34.57,
-        "change": 0.41,
-        "pct_change": 1.2,
-        "volume": 1366.13,
+        "price": 34.29,
+        "change": -0.28,
+        "pct_change": -0.81,
+        "volume": 1976.49,
         "tag": "DELAYED"
       },
       {
         "code": "Z74",
         "name": "Singtel",
-        "price": 4.31,
-        "change": 0.06,
-        "pct_change": 1.412,
-        "volume": 13163.8,
+        "price": 4.27,
+        "change": -0.04,
+        "pct_change": -0.928,
+        "volume": 13397.7,
         "tag": "DELAYED"
       },
       {
         "code": "U96",
         "name": "Sembcorp Ind",
         "price": 6.48,
-        "change": 0.07,
-        "pct_change": 1.092,
-        "volume": 4367.1,
+        "change": 0.0,
+        "pct_change": 0.0,
+        "volume": 2481.5,
         "tag": "DELAYED"
       }
     ],
@@ -160,12 +160,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-30 07:00 SGT"
+    "fetched_at": "2026-12-31 07:04 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
+      {
+        "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+        "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+        "ts": 1798659720.0,
+        "published_sgt": "2026-12-31 03:42 SGT",
+        "score": 17.5
+      },
+      {
+        "title": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+        "source": "Reuters",
+        "summary": "World shares stay down after Fed minutes, oil drops as US inventories rise  Reuters",
+        "ts": 1798659796.0,
+        "published_sgt": "2026-12-31 03:43 SGT",
+        "score": 13.0
+      },
       {
         "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
         "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -176,12 +194,39 @@
         "score": 13.0
       },
       {
-        "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+        "ts": 1798670520.0,
+        "published_sgt": "2026-12-31 06:42 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "Prediction market traders are split on rate outlook for 2027",
+        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
         "source": "CNBC Finance",
-        "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-        "ts": 1798468405.0,
-        "published_sgt": "2026-12-28 22:33 SGT",
+        "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+        "ts": 1798660069.0,
+        "published_sgt": "2026-12-31 03:47 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1798659000.0,
+        "published_sgt": "2026-12-31 03:30 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+        "source": "Reuters",
+        "summary": "Gold nears one-month low as dollar firms ahead of Fed minutes  Reuters",
+        "ts": 1798644484.0,
+        "published_sgt": "2026-12-30 23:28 SGT",
         "score": 11.5
       },
       {
@@ -194,66 +239,21 @@
         "score": 11.5
       },
       {
-        "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-        "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "source": "CNBC Finance",
+        "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+        "ts": 1798659821.0,
+        "published_sgt": "2026-12-31 03:43 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
         "source": "MarketWatch Top",
-        "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-        "ts": 1798578720.0,
-        "published_sgt": "2026-12-30 05:12 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-        "source": "Reuters",
-        "summary": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts  Reuters",
-        "ts": 1798574504.0,
-        "published_sgt": "2026-12-30 04:01 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-        "source": "CNBC Economy",
-        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-        "ts": 1798038966.0,
-        "published_sgt": "2026-12-23 23:16 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-        "source": "CNBC Finance",
-        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-        "ts": 1797613862.0,
-        "published_sgt": "2026-12-19 01:11 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "source": "CNBC Economy",
-        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-        "ts": 1797566283.0,
-        "published_sgt": "2026-12-18 11:58 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "source": "CNBC Finance",
-        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-        "ts": 1797366866.0,
-        "published_sgt": "2026-12-16 04:34 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-        "source": "CNBC Economy",
-        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-        "ts": 1796857152.0,
-        "published_sgt": "2026-12-10 06:59 SGT",
+        "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+        "ts": 1798659660.0,
+        "published_sgt": "2026-12-31 03:41 SGT",
         "score": 10.0
       }
     ],
@@ -261,12 +261,57 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-30 07:00 SGT"
+    "fetched_at": "2026-12-31 07:04 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
+      {
+        "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+        "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+        "source": "CNA Singapore",
+        "summary": "\"Checks conducted by other key banks in Singapore have not identified similar vulnerabilities in their internet and mobile banking applications,\" said the Cyber Security Agency of Singapore and the Monetary Authority of Singapore.",
+        "ts": 1798644300.0,
+        "published_sgt": "2026-12-30 23:25 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "Dollar holds gains after Fed meeting minutes",
+        "url": "https://www.channelnewsasia.com/business/dollar-fed-meeting-minutes-6743421",
+        "source": "CNA Business",
+        "summary": "Traders are evaluating how many times the US central bank is likely to hike rates next year as it battles elevated inflation.&nbsp;",
+        "ts": 1798643640.0,
+        "published_sgt": "2026-12-30 23:14 SGT",
+        "score": 11.5
+      },
+      {
+        "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total $5.5 million",
+        "url": "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million",
+        "source": "Straits Times Biz",
+        "summary": "<p>The CEO of Raffles Family Office has also been reprimanded by the regulator.</p>",
+        "ts": 1798670520.0,
+        "published_sgt": "2026-12-31 06:42 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
+        "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+        "source": "Straits Times Biz",
+        "summary": "<p>Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting.</p>",
+        "ts": 1798666345.0,
+        "published_sgt": "2026-12-31 05:32 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+        "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
+        "source": "CNA Business",
+        "summary": "Pakistan's central bank said customers' funds and deposits remain safe as financial institutions upgrade their security systems amid rising cyber threats.",
+        "ts": 1798623000.0,
+        "published_sgt": "2026-12-30 17:30 SGT",
+        "score": 10.0
+      },
       {
         "title": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
         "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
@@ -274,87 +319,42 @@
         "summary": "<p>Hackers are shifting their attention to compromising the technology infrastructure that moves money.</p>",
         "ts": 1798518633.0,
         "published_sgt": "2026-12-29 12:30 SGT",
-        "score": 13.0
+        "score": 10.0
       },
       {
-        "title": "'Very unusual': Maybank cyberattack reveals risks beyond typical banking scams, say experts",
-        "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351",
+        "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+        "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
         "source": "CNA Singapore",
-        "summary": "A lawyer said that banks are generally legally obliged to reimburse customers if a transaction is genuinely unauthorised.",
-        "ts": 1798548540.0,
-        "published_sgt": "2026-12-29 20:49 SGT",
+        "summary": "\"Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers,\" says the Association of Banks in Singapore.",
+        "ts": 1798616104.0,
+        "published_sgt": "2026-12-30 15:35 SGT",
         "score": 8.5
       },
       {
-        "title": "Petronas Chemicals' plan for plastics recycling plant stalls, documents show",
-        "url": "https://www.channelnewsasia.com/business/petronas-chemicals-plan-plastics-recycling-plant-stalls-documents-show-6741131",
-        "source": "CNA Business",
-        "summary": "",
-        "ts": 1798537211.0,
-        "published_sgt": "2026-12-29 17:40 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Traffic, parking, flash floods: How Putrajaya plans to keep up as more Malaysians move to cities",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/29/traffic-parking-flash-floods-how-putrajaya-plans-to-keep-up-as-more-malaysians-move-to-cities/248838",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 29 — With 85 per cent of Malaysians expected to live in urban areas by 2040, the government is steppin...",
-        "ts": 1798585200.0,
-        "published_sgt": "2026-12-30 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
-        "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
-        "source": "CNA Business",
-        "summary": "",
-        "ts": 1798582291.0,
-        "published_sgt": "2026-12-30 06:11 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
-        "url": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551",
-        "source": "CNA Singapore",
-        "summary": "Delivering the Budget is one of the most visible responsibilities in Cabinet and giving it to the second finance minister early in his political career shows the prime minister’s considerable confidence in him, say political observers.",
-        "ts": 1798581600.0,
-        "published_sgt": "2026-12-30 06:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-        "url": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
+        "title": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+        "url": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
         "source": "Straits Times Biz",
-        "summary": "<p>The Dow Jones Industrial Average fell 27.52 points, or 0.05%, to 50,456.72.</p>",
-        "ts": 1798579345.0,
-        "published_sgt": "2026-12-30 05:22 SGT",
-        "score": 7.0
+        "summary": "<p>They may introduce more authentication checks, lower transaction limits or suspend some online services to protect customers.</p>",
+        "ts": 1798615055.0,
+        "published_sgt": "2026-12-30 15:17 SGT",
+        "score": 8.5
       },
       {
-        "title": "Action for AIDS Singapore receives ransom demand over alleged data breach",
-        "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
-        "source": "CNA Singapore",
-        "summary": "The organisation said it took the threat very seriously and was investigating the validity of the claim.",
-        "ts": 1798542420.0,
-        "published_sgt": "2026-12-29 19:07 SGT",
-        "score": 7.0
+        "title": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
+        "url": "https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
+        "source": "Straits Times Biz",
+        "summary": "<p>Parents are encouraged to have banking arrangements in place by March 31, 2027, said MSF.</p>",
+        "ts": 1798603200.0,
+        "published_sgt": "2026-12-30 12:00 SGT",
+        "score": 8.5
       },
       {
-        "title": "Standard Chartered restores online, mobile banking after month's second outage",
-        "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
-        "source": "CNA Business",
-        "summary": "Investigations so far had found the issue was not cybersecurity-related, said Standard Chartered in a statement.&nbsp;",
-        "ts": 1798534829.0,
-        "published_sgt": "2026-12-29 17:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "Enough statements, issue clear rules on palm oil blending, maritime firm CEO tells authorities",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/29/enough-statements-issue-clear-rules-on-palm-oil-blending-maritime-firm-ceo-tells-authorities/248865",
+        "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927",
         "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 29 — The authorities should issue a formal circular on palm oil blending in Malaysian waters instead o...",
-        "ts": 1798530000.0,
-        "published_sgt": "2026-12-29 15:40 SGT",
+        "summary": "KUALA LUMPUR, Dec 31 — Malaysia ushers in 2027 with a series of initiatives, regulations and policy changes aimed at str...",
+        "ts": 1798671600.0,
+        "published_sgt": "2026-12-31 07:00 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-30 07:00 SGT"
+    "fetched_at": "2026-12-31 07:04 SGT"
   }
 }
