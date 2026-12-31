@@ -6,10 +6,10 @@
       {
         "label": "S&P 500",
         "ticker": "SPY",
-        "price": 729.61,
-        "change": -6.66,
-        "pct_change": -0.9046,
-        "as_of": "2026-12-31 05:00 SGT",
+        "price": 723.41,
+        "change": -6.2,
+        "pct_change": -0.8498,
+        "as_of": "2027-01-01 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (SPY)",
         "delayed": false
@@ -17,10 +17,10 @@
       {
         "label": "Nasdaq 100 / Comp",
         "ticker": "QQQ",
-        "price": 669.63,
-        "change": -5.09,
-        "pct_change": -0.7544,
-        "as_of": "2026-12-31 05:00 SGT",
+        "price": 662.52,
+        "change": -7.11,
+        "pct_change": -1.0618,
+        "as_of": "2027-01-01 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (QQQ)",
         "delayed": false
@@ -28,10 +28,10 @@
       {
         "label": "Dow Jones",
         "ticker": "DIA",
-        "price": 498.8,
-        "change": -5.0,
-        "pct_change": -0.9925,
-        "as_of": "2026-12-31 05:00 SGT",
+        "price": 494.26,
+        "change": -4.54,
+        "pct_change": -0.9102,
+        "as_of": "2027-01-01 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (DIA)",
         "delayed": false
@@ -39,10 +39,10 @@
       {
         "label": "US Dollar Index (DXY)",
         "ticker": "UUP",
-        "price": 29.96,
-        "change": 0.04,
-        "pct_change": 0.1337,
-        "as_of": "2026-12-31 05:00 SGT",
+        "price": 30.12,
+        "change": 0.16,
+        "pct_change": 0.534,
+        "as_of": "2027-01-01 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (UUP)",
         "delayed": false
@@ -50,10 +50,10 @@
       {
         "label": "Gold (XAU/USD)",
         "ticker": "GLD",
-        "price": 322.23,
-        "change": -2.01,
-        "pct_change": -0.6199,
-        "as_of": "2026-12-31 05:00 SGT",
+        "price": 326.88,
+        "change": 4.65,
+        "pct_change": 1.4431,
+        "as_of": "2027-01-01 05:00 SGT",
         "source": "Finnhub",
         "tag": "PROXY (GLD)",
         "delayed": false
@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-31 07:03 SGT"
+    "fetched_at": "2027-01-01 07:03 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -72,18 +72,18 @@
       {
         "id": "DGS2",
         "label": "US 2Y Treasury Yield",
-        "value": 4.85,
-        "change_bps": 0.0,
-        "as_of": "2026-12-29",
+        "value": 4.83,
+        "change_bps": -1.9999999999999574,
+        "as_of": "2026-12-30",
         "frequency": "Daily",
         "unit": "%"
       },
       {
         "id": "DGS10",
         "label": "US 10Y Treasury Yield",
-        "value": 5.07,
-        "change_bps": 3.000000000000025,
-        "as_of": "2026-12-29",
+        "value": 5.06,
+        "change_bps": -1.0000000000000675,
+        "as_of": "2026-12-30",
         "frequency": "Daily",
         "unit": "%"
       },
@@ -97,11 +97,11 @@
         "unit": "%"
       }
     ],
-    "spread_10y_2y": 0.22000000000000064,
+    "spread_10y_2y": 0.22999999999999954,
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-31 07:03 SGT"
+    "fetched_at": "2027-01-01 07:03 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -111,46 +111,46 @@
       {
         "code": "D05",
         "name": "DBS",
-        "price": 61.72,
-        "change": -0.45,
-        "pct_change": -0.724,
-        "volume": 3554.0,
+        "price": 61.63,
+        "change": -0.09,
+        "pct_change": -0.146,
+        "volume": 2958.32,
         "tag": "DELAYED"
       },
       {
         "code": "O39",
         "name": "OCBC Bank",
-        "price": 24.86,
-        "change": -0.31,
-        "pct_change": -1.232,
-        "volume": 5133.22,
+        "price": 24.89,
+        "change": 0.03,
+        "pct_change": 0.121,
+        "volume": 3583.54,
         "tag": "DELAYED"
       },
       {
         "code": "U11",
         "name": "UOB",
-        "price": 34.29,
-        "change": -0.28,
-        "pct_change": -0.81,
-        "volume": 1976.49,
+        "price": 34.17,
+        "change": -0.12,
+        "pct_change": -0.35,
+        "volume": 2118.92,
         "tag": "DELAYED"
       },
       {
         "code": "Z74",
         "name": "Singtel",
-        "price": 4.27,
-        "change": -0.04,
-        "pct_change": -0.928,
-        "volume": 13397.7,
+        "price": 4.28,
+        "change": 0.01,
+        "pct_change": 0.234,
+        "volume": 5474.8,
         "tag": "DELAYED"
       },
       {
         "code": "U96",
         "name": "Sembcorp Ind",
-        "price": 6.48,
-        "change": 0.0,
-        "pct_change": 0.0,
-        "volume": 2481.5,
+        "price": 6.51,
+        "change": 0.03,
+        "pct_change": 0.463,
+        "volume": 2307.6,
         "tag": "DELAYED"
       }
     ],
@@ -160,28 +160,19 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-31 07:04 SGT"
+    "fetched_at": "2027-01-01 07:03 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
       {
-        "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-        "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
-        "ts": 1798659720.0,
-        "published_sgt": "2026-12-31 03:42 SGT",
-        "score": 17.5
-      },
-      {
-        "title": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+        "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
         "source": "Reuters",
-        "summary": "World shares stay down after Fed minutes, oil drops as US inventories rise  Reuters",
-        "ts": 1798659796.0,
-        "published_sgt": "2026-12-31 03:43 SGT",
+        "summary": "Traders expect three Fed rate hikes by June as inflation risks rise  Reuters",
+        "ts": 1798744848.0,
+        "published_sgt": "2027-01-01 03:20 SGT",
         "score": 13.0
       },
       {
@@ -194,66 +185,75 @@
         "score": 13.0
       },
       {
-        "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-        "ts": 1798670520.0,
-        "published_sgt": "2026-12-31 06:42 SGT",
+        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+        "ts": 1798730844.0,
+        "published_sgt": "2026-12-31 23:27 SGT",
         "score": 11.5
       },
       {
-        "title": "Prediction market traders are split on rate outlook for 2027",
-        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-        "source": "CNBC Finance",
-        "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-        "ts": 1798660069.0,
-        "published_sgt": "2026-12-31 03:47 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "ts": 1798659000.0,
-        "published_sgt": "2026-12-31 03:30 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+        "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
         "source": "Reuters",
-        "summary": "Gold nears one-month low as dollar firms ahead of Fed minutes  Reuters",
-        "ts": 1798644484.0,
-        "published_sgt": "2026-12-30 23:28 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-        "source": "CNBC Economy",
-        "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-        "ts": 1796838075.0,
-        "published_sgt": "2026-12-10 01:41 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-        "source": "CNBC Finance",
-        "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-        "ts": 1798659821.0,
-        "published_sgt": "2026-12-31 03:43 SGT",
+        "summary": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
+        "ts": 1798750913.0,
+        "published_sgt": "2027-01-01 05:01 SGT",
         "score": 10.0
       },
       {
-        "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+        "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+        "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
         "source": "MarketWatch Top",
-        "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-        "ts": 1798659660.0,
-        "published_sgt": "2026-12-31 03:41 SGT",
+        "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+        "ts": 1798744860.0,
+        "published_sgt": "2027-01-01 03:21 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+        "source": "Reuters",
+        "summary": "Oil and copper jump as Trump imposes tariffs, US stocks pull back  Reuters",
+        "ts": 1798738699.0,
+        "published_sgt": "2027-01-01 01:38 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "source": "CNBC Economy",
+        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+        "ts": 1798038966.0,
+        "published_sgt": "2026-12-23 23:16 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+        "source": "CNBC Finance",
+        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+        "ts": 1797613862.0,
+        "published_sgt": "2026-12-19 01:11 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+        "ts": 1797566283.0,
+        "published_sgt": "2026-12-18 11:58 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "source": "CNBC Finance",
+        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+        "ts": 1797366866.0,
+        "published_sgt": "2026-12-16 04:34 SGT",
         "score": 10.0
       }
     ],
@@ -261,100 +261,100 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-31 07:04 SGT"
+    "fetched_at": "2027-01-01 07:03 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
       {
-        "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
-        "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+        "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
+        "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
         "source": "CNA Singapore",
-        "summary": "\"Checks conducted by other key banks in Singapore have not identified similar vulnerabilities in their internet and mobile banking applications,\" said the Cyber Security Agency of Singapore and the Monetary Authority of Singapore.",
-        "ts": 1798644300.0,
-        "published_sgt": "2026-12-30 23:25 SGT",
+        "summary": "The cross-border rail service will now move into the regulatory licensing phase before it&nbsp;commences&nbsp;passenger service.",
+        "ts": 1798711307.0,
+        "published_sgt": "2026-12-31 18:01 SGT",
         "score": 11.5
       },
       {
-        "title": "Dollar holds gains after Fed meeting minutes",
-        "url": "https://www.channelnewsasia.com/business/dollar-fed-meeting-minutes-6743421",
-        "source": "CNA Business",
-        "summary": "Traders are evaluating how many times the US central bank is likely to hike rates next year as it battles elevated inflation.&nbsp;",
-        "ts": 1798643640.0,
-        "published_sgt": "2026-12-30 23:14 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total $5.5 million",
-        "url": "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million",
-        "source": "Straits Times Biz",
-        "summary": "<p>The CEO of Raffles Family Office has also been reprimanded by the regulator.</p>",
-        "ts": 1798670520.0,
-        "published_sgt": "2026-12-31 06:42 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-        "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-        "source": "Straits Times Biz",
-        "summary": "<p>Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting.</p>",
-        "ts": 1798666345.0,
-        "published_sgt": "2026-12-31 05:32 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-        "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
-        "source": "CNA Business",
-        "summary": "Pakistan's central bank said customers' funds and deposits remain safe as financial institutions upgrade their security systems amid rising cyber threats.",
-        "ts": 1798623000.0,
-        "published_sgt": "2026-12-30 17:30 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
-        "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
-        "source": "Straits Times Biz",
-        "summary": "<p>Hackers are shifting their attention to compromising the technology infrastructure that moves money.</p>",
-        "ts": 1798518633.0,
-        "published_sgt": "2026-12-29 12:30 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
-        "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
-        "source": "CNA Singapore",
-        "summary": "\"Banks will compensate customers for any account losses arising from a breach of their cybersecurity defences or those of their outsourced service providers,\" says the Association of Banks in Singapore.",
-        "ts": 1798616104.0,
-        "published_sgt": "2026-12-30 15:35 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
-        "url": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
-        "source": "Straits Times Biz",
-        "summary": "<p>They may introduce more authentication checks, lower transaction limits or suspend some online services to protect customers.</p>",
-        "ts": 1798615055.0,
-        "published_sgt": "2026-12-30 15:17 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
-        "url": "https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
-        "source": "Straits Times Biz",
-        "summary": "<p>Parents are encouraged to have banking arrangements in place by March 31, 2027, said MSF.</p>",
-        "ts": 1798603200.0,
-        "published_sgt": "2026-12-30 12:00 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927",
+        "title": "Lost money in unauthorised online transactions? Banks in Malaysia must compensate you in full if solely at fault, says finance minister",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/lost-money-in-unauthorised-online-transactions-banks-in-malaysia-must-compensate-you-in-full-if-solely-at-fault-says-finance-minister/249104",
         "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 31 — Malaysia ushers in 2027 with a series of initiatives, regulations and policy changes aimed at str...",
-        "ts": 1798671600.0,
-        "published_sgt": "2026-12-31 07:00 SGT",
+        "summary": "KUALA LUMPUR, Dec 31 — Bank customers are entitled to full compensation from banks if an investigation finds that the lo...",
+        "ts": 1798704420.0,
+        "published_sgt": "2026-12-31 16:07 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "New year, new rates: Here’s how QR payment fees are changing for Malaysian merchants starting today",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/new-year-new-rates-heres-how-qr-payment-fees-are-changing-for-malaysian-merchants-starting-today/249088",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Jan 1 — Starting today, several major banks and e-wallet providers are introducing or revising their merch...",
+        "ts": 1798758000.0,
+        "published_sgt": "2027-01-01 07:00 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities",
+        "url": "https://www.channelnewsasia.com/singapore/new-year-2027-countdown-marina-bay-6745026",
+        "source": "CNA Singapore",
+        "summary": "This year's countdown celebrations stretched across 10 locations - Marina Bay, The Kallang, Clarke Quay and six heartland areas.&nbsp;",
+        "ts": 1798735500.0,
+        "published_sgt": "2027-01-01 00:45 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Singapore banking body’s pledge to cover cyberattack losses welcome, but execution is key",
+        "url": "https://www.straitstimes.com/business/singapore-banking-bodys-pledge-to-cover-cyberattack-losses-welcome-but-execution-is-key",
+        "source": "Straits Times Biz",
+        "summary": "<p>Customers must be assured that banks are doing their utmost to safeguard their funds.</p>",
+        "ts": 1798720166.0,
+        "published_sgt": "2026-12-31 20:29 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Dutch banks face big increase in cyber incidents, central bank says",
+        "url": "https://www.channelnewsasia.com/business/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says-6744531",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1798705120.0,
+        "published_sgt": "2026-12-31 16:18 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "‘Surreal, but nice’: Malaysia’s Chief Justice channels romcom classic ‘Notting Hill’ to sum up his first year",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/surreal-but-nice-malaysias-chief-justice-channels-romcom-classic-notting-hill-to-sum-up-his-first-year/249098",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Dec 31 — Chief Justice Tun Wan Ahmad Farid Wan Salleh described 2026 as a challenging year, crediting the...",
+        "ts": 1798703340.0,
+        "published_sgt": "2026-12-31 15:49 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Malaysia set to deepen South Asia footprint in 2027, with focus on India, Bangladesh and Pakistan",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-set-to-deepen-south-asia-footprint-in-2027-with-focus-on-india-bangladesh-and-pakistan/249065",
+        "source": "Malay Mail MY",
+        "summary": "HYDERABAD, Jan 1 — Malaysia has a growing footprint in South Asia. In 2026, Malaysia deepened its diplomatic and economi...",
+        "ts": 1798758000.0,
+        "published_sgt": "2027-01-01 07:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "AI, data analytics key to preventing student dropouts in Malaysia, experts say",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/ai-data-analytics-key-to-preventing-student-dropouts-in-malaysia-experts-say/249053",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Jan 1 — Although the number of students dropping out of the education system has declined, the issue warra...",
+        "ts": 1798758000.0,
+        "published_sgt": "2027-01-01 07:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+        "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+        "source": "CNA Singapore",
+        "summary": "Among the changes ushering in the new year are smaller rebates for electric vehicles, the option of more childcare leave for working parents and higher MediSave withdrawal limits.",
+        "ts": 1798754400.0,
+        "published_sgt": "2027-01-01 06:00 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-31 07:04 SGT"
+    "fetched_at": "2027-01-01 07:03 SGT"
   }
 }
