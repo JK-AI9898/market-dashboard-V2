@@ -63,7 +63,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2027-01-01 07:03 SGT"
+    "fetched_at": "2027-01-02 07:00 SGT"
   },
   "macro": {
     "source": "FRED (Federal Reserve Bank of St. Louis)",
@@ -101,7 +101,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2027-01-01 07:03 SGT"
+    "fetched_at": "2027-01-02 07:00 SGT"
   },
   "sgx": {
     "source": "SGX Unofficial JSON (Delayed)",
@@ -160,21 +160,12 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2027-01-01 07:03 SGT"
+    "fetched_at": "2027-01-02 07:00 SGT"
   },
   "us_news": {
     "source": "RSS (CNBC/MarketWatch) + Finnhub Market News",
     "delayed": false,
     "items": [
-      {
-        "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-        "source": "Reuters",
-        "summary": "Traders expect three Fed rate hikes by June as inflation risks rise  Reuters",
-        "ts": 1798744848.0,
-        "published_sgt": "2027-01-01 03:20 SGT",
-        "score": 13.0
-      },
       {
         "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
         "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -185,39 +176,21 @@
         "score": 13.0
       },
       {
-        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-        "source": "CNBC",
-        "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-        "ts": 1798730844.0,
-        "published_sgt": "2026-12-31 23:27 SGT",
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch Top",
+        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+        "ts": 1798825500.0,
+        "published_sgt": "2027-01-02 01:45 SGT",
         "score": 11.5
       },
       {
-        "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+        "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
         "source": "Reuters",
-        "summary": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
-        "ts": 1798750913.0,
-        "published_sgt": "2027-01-01 05:01 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-        "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-        "source": "MarketWatch Top",
-        "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-        "ts": 1798744860.0,
-        "published_sgt": "2027-01-01 03:21 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-        "source": "Reuters",
-        "summary": "Oil and copper jump as Trump imposes tariffs, US stocks pull back  Reuters",
-        "ts": 1798738699.0,
-        "published_sgt": "2027-01-01 01:38 SGT",
+        "summary": "Traders expect three Fed rate hikes by June as inflation risks rise  Reuters",
+        "ts": 1798744848.0,
+        "published_sgt": "2027-01-01 03:20 SGT",
         "score": 10.0
       },
       {
@@ -255,44 +228,125 @@
         "ts": 1797366866.0,
         "published_sgt": "2026-12-16 04:34 SGT",
         "score": 10.0
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "ts": 1796857152.0,
+        "published_sgt": "2026-12-10 06:59 SGT",
+        "score": 10.0
+      },
+      {
+        "title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+        "source": "Reuters",
+        "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters",
+        "ts": 1798799314.0,
+        "published_sgt": "2027-01-01 18:28 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+        "source": "Reuters",
+        "summary": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters",
+        "ts": 1798797923.0,
+        "published_sgt": "2027-01-01 18:05 SGT",
+        "score": 8.5
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2027-01-01 07:03 SGT"
+    "fetched_at": "2027-01-02 07:00 SGT"
   },
   "sgmy_news": {
     "source": "RSS (CNA / Straits Times / Malay Mail)",
     "delayed": false,
     "items": [
       {
-        "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
-        "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
-        "source": "CNA Singapore",
-        "summary": "The cross-border rail service will now move into the regulatory licensing phase before it&nbsp;commences&nbsp;passenger service.",
-        "ts": 1798711307.0,
-        "published_sgt": "2026-12-31 18:01 SGT",
-        "score": 11.5
-      },
-      {
-        "title": "Lost money in unauthorised online transactions? Banks in Malaysia must compensate you in full if solely at fault, says finance minister",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/lost-money-in-unauthorised-online-transactions-banks-in-malaysia-must-compensate-you-in-full-if-solely-at-fault-says-finance-minister/249104",
+        "title": "Malaysia begins under-16 age checks on Facebook, Instagram, TikTok and YouTube; existing accounts by March 31",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204",
         "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 31 — Bank customers are entitled to full compensation from banks if an investigation finds that the lo...",
-        "ts": 1798704420.0,
-        "published_sgt": "2026-12-31 16:07 SGT",
-        "score": 10.0
-      },
-      {
-        "title": "New year, new rates: Here’s how QR payment fees are changing for Malaysian merchants starting today",
-        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/new-year-new-rates-heres-how-qr-payment-fees-are-changing-for-malaysian-merchants-starting-today/249088",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Jan 1 — Starting today, several major banks and e-wallet providers are introducing or revising their merch...",
-        "ts": 1798758000.0,
-        "published_sgt": "2027-01-01 07:00 SGT",
+        "summary": "KUALA LUMPUR, Jan 1 — Facebook, Instagram, TikTok and YouTube are beginning the phased implementation of the Multi-Layer...",
+        "ts": 1798797540.0,
+        "published_sgt": "2027-01-01 17:59 SGT",
         "score": 8.5
+      },
+      {
+        "title": "Singapore Counselling Centre reports data breach involving mental health platform Mindlistic, US$50,000 ransom demand",
+        "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726",
+        "source": "CNA Singapore",
+        "summary": "The centre said its core IT system is unaffected and the cyber incident is confined to the Mindlistic mental health platform.",
+        "ts": 1798795800.0,
+        "published_sgt": "2027-01-01 17:30 SGT",
+        "score": 8.5
+      },
+      {
+        "title": "Old friends and a whole lot of durian diplomacy: Malaysia marks 70 years on the world stage",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/02/old-friends-and-a-whole-lot-of-durian-diplomacy-malaysia-marks-70-years-on-the-world-stage/249170",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Jan 2 — Malaysia will mark a significant milestone in its diplomatic history in 2027, celebrating the 70th...",
+        "ts": 1798844400.0,
+        "published_sgt": "2027-01-02 07:00 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "From his grandfather’s building materials shop to Italian luxury furniture: Meet the man behind Flexform Singapore",
+        "url": "https://www.channelnewsasia.com/luxury/people/flexform-singapore-lim-swee-hoe-6742081",
+        "source": "CNA Singapore",
+        "summary": "As a child, Lim Swee Hoe listened in on business conversations in his grandfather’s shop on Changi Road. The lessons he learnt there continue to shape his approach to business today.",
+        "ts": 1798839002.0,
+        "published_sgt": "2027-01-02 05:30 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Wet New Year’s Day: Lightning, heavy downpours expected across parts of 10 states, federal territories until 6pm",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/wet-new-years-day-lightning-heavy-downpours-expected-across-parts-of-10-states-federal-territories-until-6pm/249193",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Jan 1 — The Malaysian Meteorological Department (MetMalaysia) has issued a thunderstorm warning across mul...",
+        "ts": 1798790820.0,
+        "published_sgt": "2027-01-01 16:07 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "King and Queen express grief over death of military officer and two sons in Johor",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/king-and-queen-express-grief-over-death-of-military-officer-and-two-sons-in-johor/249169",
+        "source": "Malay Mail MY",
+        "summary": "JOHOR BAHRU, Jan 1 — The King and Queen of Malaysia, His Majesty Sultan Ibrahim and Her Majesty Raja Zarith Sofiah, have...",
+        "ts": 1798781100.0,
+        "published_sgt": "2027-01-01 13:25 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "Farewell Jabatan Perangkaan: DOSM adopts new Malay name Jabatan Statistik Malaysia",
+        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/farewell-jabatan-perangkaan-dosm-adopts-new-malay-name-jabatan-statistik-malaysia/249159",
+        "source": "Malay Mail MY",
+        "summary": "KUALA LUMPUR, Jan 1 — The Department of Statistics Malaysia (DOSM) is now officially known in Malay as Jabatan Statistik...",
+        "ts": 1798774800.0,
+        "published_sgt": "2027-01-01 11:40 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "China court declares Evergrande’s main property unit bankrupt",
+        "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+        "source": "Straits Times Biz",
+        "summary": "<p>The bankruptcy ruling concerns Evergrande’s main mainland property development subsidiary.</p>",
+        "ts": 1798773960.0,
+        "published_sgt": "2027-01-01 11:26 SGT",
+        "score": 7.0
+      },
+      {
+        "title": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
+        "url": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+        "source": "Straits Times Biz",
+        "summary": "<p>The company also expects “limited” impact from the US semiconductor export controls.</p>",
+        "ts": 1798772520.0,
+        "published_sgt": "2027-01-01 11:02 SGT",
+        "score": 7.0
       },
       {
         "title": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities",
@@ -301,60 +355,6 @@
         "summary": "This year's countdown celebrations stretched across 10 locations - Marina Bay, The Kallang, Clarke Quay and six heartland areas.&nbsp;",
         "ts": 1798735500.0,
         "published_sgt": "2027-01-01 00:45 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Singapore banking body’s pledge to cover cyberattack losses welcome, but execution is key",
-        "url": "https://www.straitstimes.com/business/singapore-banking-bodys-pledge-to-cover-cyberattack-losses-welcome-but-execution-is-key",
-        "source": "Straits Times Biz",
-        "summary": "<p>Customers must be assured that banks are doing their utmost to safeguard their funds.</p>",
-        "ts": 1798720166.0,
-        "published_sgt": "2026-12-31 20:29 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Dutch banks face big increase in cyber incidents, central bank says",
-        "url": "https://www.channelnewsasia.com/business/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says-6744531",
-        "source": "CNA Business",
-        "summary": "",
-        "ts": 1798705120.0,
-        "published_sgt": "2026-12-31 16:18 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "‘Surreal, but nice’: Malaysia’s Chief Justice channels romcom classic ‘Notting Hill’ to sum up his first year",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/31/surreal-but-nice-malaysias-chief-justice-channels-romcom-classic-notting-hill-to-sum-up-his-first-year/249098",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Dec 31 — Chief Justice Tun Wan Ahmad Farid Wan Salleh described 2026 as a challenging year, crediting the...",
-        "ts": 1798703340.0,
-        "published_sgt": "2026-12-31 15:49 SGT",
-        "score": 8.5
-      },
-      {
-        "title": "Malaysia set to deepen South Asia footprint in 2027, with focus on India, Bangladesh and Pakistan",
-        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-set-to-deepen-south-asia-footprint-in-2027-with-focus-on-india-bangladesh-and-pakistan/249065",
-        "source": "Malay Mail MY",
-        "summary": "HYDERABAD, Jan 1 — Malaysia has a growing footprint in South Asia. In 2026, Malaysia deepened its diplomatic and economi...",
-        "ts": 1798758000.0,
-        "published_sgt": "2027-01-01 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "AI, data analytics key to preventing student dropouts in Malaysia, experts say",
-        "url": "https://www.malaymail.com/news/malaysia/2027/01/01/ai-data-analytics-key-to-preventing-student-dropouts-in-malaysia-experts-say/249053",
-        "source": "Malay Mail MY",
-        "summary": "KUALA LUMPUR, Jan 1 — Although the number of students dropping out of the education system has declined, the issue warra...",
-        "ts": 1798758000.0,
-        "published_sgt": "2027-01-01 07:00 SGT",
-        "score": 7.0
-      },
-      {
-        "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
-        "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
-        "source": "CNA Singapore",
-        "summary": "Among the changes ushering in the new year are smaller rebates for electric vehicles, the option of more childcare leave for working parents and higher MediSave withdrawal limits.",
-        "ts": 1798754400.0,
-        "published_sgt": "2027-01-01 06:00 SGT",
         "score": 7.0
       }
     ],
@@ -362,6 +362,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2027-01-01 07:03 SGT"
+    "fetched_at": "2027-01-02 07:00 SGT"
   }
 }
